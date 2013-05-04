@@ -41,7 +41,7 @@ Pulse meta info (April 4th 2013 - May 4th 2013)
 |--------|---------|-----------|--------------------|--------|
 |New Issues|13|5|8|25|
 |Issues Closed|94|34|32|15|
-|Commits by actual contributors|198|36|255|143|
+|Commits by author|198|36|255|143|
 
 ¹ Email emoji adds small images next to names when certain emails are used, such as [[https://raw.github.com/seaweedchan/4chan-x/master/src/General/img/emoji/neko.png]] for neko
 
