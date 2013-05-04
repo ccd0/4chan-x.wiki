@@ -36,5 +36,7 @@
 |Hide Filtered Backlinks|✘|✘|✔|✔|
 
 ¹ Email emoji add small images next to names when certain emails are used, such as [[https://raw.github.com/seaweedchan/4chan-x/master/src/General/img/emoji/neko.png]] for neko
+
 ² Fappe Tyme adds a toggle option in the header menu to hide all posts that do not contain images
+
 ³ Updater and Stats in Header option optionally adds the updater and stats into the header instead of being stuck to the corners and positioned relatively
