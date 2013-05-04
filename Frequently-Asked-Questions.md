@@ -66,8 +66,6 @@ That's not up to me. You should [request this from Ahoka](https://github.com/aho
 
 <img src=https://raw.github.com/seaweedchan/4chan-x/master/src/General/img/emoji/neko.png> - *neko*
 
-<img src=https://raw.github.com/seaweedchan/4chan-x/master/src/General/img/emoji/arch.png> - *arch*
-
 <img src=https://raw.github.com/seaweedchan/4chan-x/master/src/General/img/emoji/openbsd.png> - *openbsd*
 
 <img src=https://raw.github.com/seaweedchan/4chan-x/master/src/General/img/emoji/osx.png> - *osx*
