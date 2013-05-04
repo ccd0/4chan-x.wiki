@@ -21,6 +21,7 @@ This fork was originally made in response to 4chan Style Script and OneeChan, an
 |Linkification|✘|✘|✔|✔|
 |Link Titles|✘|✘|✔|✔|
 |QR Header Shortcut|✔ Forced|✔ Forced|✔ Optional|✘|
+|"Reply to Thread" link|✘|✘|✔|✘ Has a permanent QR instead|
 |Fappe Tyme²|✘|✘|✔|✔|
 |Updater and Stats in Header³|✘|✘|✔ Optional|✔ Optional|
 |Post Success! notifications|✔ Forced|✔ Forced|✔ Optional|✔ Optional|
