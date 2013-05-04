@@ -34,6 +34,7 @@
 |Ad blocking|✘|✘|✘|✔|
 |Vertical auto-hidden QR|✘|✘|✘|✔|
 |Hide Filtered Backlinks option|✘|✘|✔|✔|
+|Archive selection|✘|✘|✔|✔|
 
 ¹ Email emoji adds small images next to names when certain emails are used, such as [[https://raw.github.com/seaweedchan/4chan-x/master/src/General/img/emoji/neko.png]] for neko
 
