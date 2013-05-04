@@ -5,7 +5,7 @@
 
 |        |MayhemYDG|ihavenoface|seaweedchan|zixaphir|
 |--------|---------|-----------|-----------|--------|
-|Image Prefetching|✘|✔|✔|✔|
+|Image Replace (prefetching)|✘|✔|✔|✔|
 |User ID coloring|✘|✔|✔|✔|
 |Theming|✘|✘|✘|✔ Forced|
 |Mascots|✘|✘|✘|✔|
