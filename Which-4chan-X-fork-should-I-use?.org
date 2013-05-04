@@ -30,7 +30,7 @@
 |Toggle sage keybind|✘|✘|✔|✘ Inserts, does not toggle|
 |Catalog keybind|✘|✘|✔|✘|
 |Header auto-hide toggle keybind|✘|✘|✔|✘|
-|Custom Naviation toggle keybind|✘|✘|✘|✔|
+|Custom Navigation toggle keybind|✘|✘|✘|✔|
 |Ad blocking|✘|✘|✘|✔|
 |Vertical auto-hidden QR|✘|✘|✘|✔|
 |Hide Filtered Backlinks|✘|✘|✔|✔|
