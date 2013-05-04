@@ -1,0 +1,40 @@
+- MayhemYDG : [[https://github.com/mayhemydg/4chan-x/][v3 branch]]
+- ihavenoface : [[https://github.com/ihavenoface/4chan-x/][v3 branch]]
+- seaweedchan : [[https://github.com/seaweedchan/4chan-x/][master branch]]
+- zixaphir : [[https://github.com/zixaphir/Appchan-x/tree/Av2][Av2 branch]]
+
+|        |MayhemYDG|ihavenoface|seaweedchan|zixaphir|
+|--------|---------|-----------|-----------|--------|
+|Image Prefetching|✘|✔|✔|✔|
+|User ID coloring|✘|✔|✔|✔|
+|Theming|✘|✘|✘|✔ Forced|
+|Mascots|✘|✘|✘|✔|
+|Email emoji¹|✘|✘|✔ No ponies|✔|
+|Quote Threading|✘|✘|✔|✔|
+|Embedding|✘|✘|✔|✔|
+|Linkification|✘|✘|✔|✔|
+|Link Titles|✘|✘|✔|✔|
+|QR Header Shortcut|✔ Forced|✔ Forced|✔ Optional|✘|
+|Fappe Tyme²|✘|✘|✔|✔|
+|Updater and Stats in Header³|✘|✘|✔ Optional|✔ Optional|
+|Post Success! notifications|✔ Forced|✔ Forced|✔ Optional|✔ Optional|
+|Does not /require/ flexbox|✘|✘|✔|✔|
+|Fixed header|✔ Forced|✔ Forced|✔ Optional|✔ Optional|
+|4chan Style Script support|✘|✘|✘|-|
+|Thread Updater minimum|5 seconds|1 second|1 second|1 second|
+|Increasing updater intervals|✔ Forced|✔ Forced|✔ Optional|✔ Optional|
+|Link to 4chan Pass|✘|✘|✔|✔|
+|Own Post Highlighting|✘|✘|✔|✘|
+|Posts Quoting You Highlighting|✘|✘|✔|✘|
+|Esc keybind doesnt close Persistent QR|✘|✘|✔|✘|
+|Toggle sage keybind|✘|✘|✔|✘ Inserts, does not toggle|
+|Catalog keybind|✘|✘|✔|✘|
+|Header auto-hide toggle keybind|✘|✘|✔|✘|
+|Custom Naviation toggle keybind|✘|✘|✘|✔|
+|Ad blocking|✘|✘|✘|✔|
+|Vertical auto-hidden QR|✘|✘|✘|✔|
+|Hide Filtered Backlinks|✘|✘|✔|✔|
+
+¹ Email emoji add small images next to names when certain emails are used, such as [[https://raw.github.com/seaweedchan/4chan-x/master/src/General/img/emoji/neko.png]] for neko
+² Fappe Tyme adds a toggle option in the header menu to hide all posts that do not contain images
+³ Updater and Stats in Header option optionally adds the updater and stats into the header instead of being stuck to the corners and positioned relatively
