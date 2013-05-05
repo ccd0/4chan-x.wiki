@@ -88,7 +88,7 @@ See [Notifications](#notifications).
 - '.warning': Orange background. General errors, like 'No file selected.' and connection error notifications.
 - '.error': Red background. This is for when things go horribly wrong! Hopefully you never see this.
 
-### <a name="quick-reply"/> Quick Reply
+## <a name="quick-reply"/> Quick Reply
 
 <img src=http://i.imgur.com/GT0Y5N3.png>
 
