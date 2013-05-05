@@ -114,3 +114,13 @@ There shouldn't be anything extra to explain here. You might need to style \<fie
 <img src=http://i.imgur.com/WsP5UFm.png>
 
 <img src=http://i.imgur.com/yCkjj61.png>
+
+Style the menu through `.dialog` instead of `#menu` for consistency. 
+
+Every entry is given the class `.entry`. 
+
+Entries with submenus have the class `.has-submenu` and entries while hovered have the class `.focused`.
+
+The submenu can be styled with `.submenu` if needed.
+
+## <a name="posts"/> Posts
