@@ -6,9 +6,7 @@ Looking to port your userstyle from a v2-based fork to the current 4chan X? [See
 [Quick Reply](#quick-reply) 
 [Settings](#settings)   
 [Menu](#menu)    
-[Posts](#posts)    
-[Quick Reply](#quick-reply)    
-[Quick Reply](#quick-reply)    
+[Posts](#posts)      
 
 ### <a name="general"/> General
 First thing's first: You're going to need a general knowledge of CSS in order to style 4chan X.
@@ -17,4 +15,4 @@ To view the basics of CSS, I recommend starting with [the CSS syntax article on 
 
 Once you have the basics down, you can test out your CSS with the Stylish extension (for [Firefox](https://addons.mozilla.org/en-US/firefox/addon/stylish/?src=external-userstyleshome) and [Chrome](https://chrome.google.com/webstore/detail/stylish/fjnbnpbmkenffdnngjfgmeleoegfcffe)). [See the Stylish wiki](https://github.com/JasonBarnabe/stylish/wiki) for tips on writing your first userstyle.
 
-### A
+### <a name="body"/> Body
