@@ -32,3 +32,7 @@ Here's an explanation of some of the general classes 4chan X adds:
   - `index` refers to the board index. For example, http://boards.4chan.org/g/
   - `thread` is added if you're inside a thread. For example, http://boards.4chan.org/g/res/33549921
   - `catalog` is added if you're on a board's catalog. For example, http://boards.4chan.org/g/catalog
+
+Example:   
+`:root.gecko.index #qr { background-color: black; }`
+- This would make the background color of the Quick Reply black if you're on a board index and using Firefox.
