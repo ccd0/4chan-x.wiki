@@ -9,17 +9,17 @@ Looking to port your userstyle from a v2-based fork to the current 4chan X? [See
 [Posts](#posts)      
 [Selector Reference](#selectors)
 
-### <a name="general"/> General
+## <a name="general"/> General
 First thing's first: You're going to need a general knowledge of CSS in order to style 4chan X.
 
 To view the basics of CSS, I recommend starting with [the CSS syntax article on w3schools.com](http://www.w3schools.com/css/css_syntax.asp) and working your way through. When you feel pretty comfortable, you can use the [Mozilla CSS reference](https://developer.mozilla.org/en-US/docs/CSS/CSS_Reference) page for *anything* you need to know about CSS.
 
 Once you have the basics down, you can write some CSS with the Stylish extension (for [Firefox](https://addons.mozilla.org/en-US/firefox/addon/stylish/?src=external-userstyleshome) and [Chrome](https://chrome.google.com/webstore/detail/stylish/fjnbnpbmkenffdnngjfgmeleoegfcffe)). [See the Stylish wiki](https://github.com/JasonBarnabe/stylish/wiki) for tips on writing your first userstyle.
 
-### <a name="document"/> Document Classes
+## <a name="document"/> Document Classes
 4chan X, like many other modern websites, adds many different classes to the document based on the options.
 
-You can adds these classes to the beginning of your CSS selectors with `:root.class`
+You can add these classes to the beginning of your CSS selectors with `:root.class`
 
 If you open your browser's element inspector (usually Inspect Element on right click of any page), you can see 4chan X's classes on the document, which is the \<html\> element.
 
@@ -37,3 +37,23 @@ Here's an explanation of some of the general classes 4chan X adds:
 Example:   
 `:root.gecko.index #qr { background-color: black; }`
 - This would make the background color of the Quick Reply black if you're on a board index and using Firefox.
+
+## <a name="header"/> Header
+*Document classes added:*    
+- `autohide` - Added if the header is set to auto-hide.
+- `fixed` - Added if the header is set to Fixed.
+- `top` - Added if Bottom Header is disabled, and thus the header is at the top of the page.
+- `bottom` - Added if Bottom Header is enabled, and thus the header is at the bottom of the page.
+
+<img src="http://i.imgur.com/PL7ulot.png">
+
+<img src=http://i.imgur.com/M6JHrBq.png>
+
+If you're porting a userstyle from an older 4chan X, the header is probably going to be the most noticeable thing that breaks, and might take the most rewriting. You should take advantage of the document classes to move content up or down in your userstyle if you need to.
+
+`#header-bar` has four children: `#board-list`, `#shortcuts`, `#scroll-marker`, and `#notifications`
+
+### Board List
+- This is the container for the Custom and Full board lists. Whichever one is not showing is set to `[hidden]`. 
+- Links in either board list that match the current board are given the class `.current`.
+- Full board list will have a link `.hide-board-list-button` that looks like [-], clicking this shows the custom board list. In the Custom board list, `toggle-all` in Custom Board Navigation becomes a [+] `.show-board-list-button` link that will show the Full board list, as well.
