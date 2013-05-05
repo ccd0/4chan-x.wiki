@@ -106,4 +106,11 @@ The QR is made up of a few different things.
 - The `form` contains everything else. `.persona` contains the `#dump-button` to open up the multiple reply dialog, as well as the `.field` inputs for name, email, and subject. 
 - `#qr-filename-container` does have a close button. You need to enter a file into it to get it to show.
 
-## <a name="settings"> Settings
+## <a name="settings"/> Settings
+There shouldn't be anything extra to explain here. You might need to style \<fieldset\> elements if porting your userstyle from v2. Make sure that `#overlay` and `#fourchanx-settings` always have a higher z-index than anything else.
+
+## <a name="menu"/> Menu
+
+<img src=http://i.imgur.com/WsP5UFm.png>
+
+<img src=http://i.imgur.com/WsP5UFm.png>
