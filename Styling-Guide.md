@@ -1,7 +1,7 @@
 Looking to port your userstyle from a v2-based fork to the current 4chan X? [See here](#selectors) to see how selectors have changed.
 
 [General](#general)    
-[Body](#body)    
+[Document Classes](#document)    
 [Header](#header)    
 [Quick Reply](#quick-reply)   
 [Settings](#settings)   
@@ -16,4 +16,4 @@ To view the basics of CSS, I recommend starting with [the CSS syntax article on 
 
 Once you have the basics down, you can test out your CSS with the Stylish extension (for [Firefox](https://addons.mozilla.org/en-US/firefox/addon/stylish/?src=external-userstyleshome) and [Chrome](https://chrome.google.com/webstore/detail/stylish/fjnbnpbmkenffdnngjfgmeleoegfcffe)). [See the Stylish wiki](https://github.com/JasonBarnabe/stylish/wiki) for tips on writing your first userstyle.
 
-### <a name="body"/> Body
+### <a name="document"/> Document Classes
