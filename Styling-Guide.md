@@ -75,3 +75,9 @@ You'll also probably notice that the header is given the class `.dialog`. This c
 
 ### Notifications
 See [Notifications](#notifications).
+
+## <a name="notifications"/> Notifications
+
+<img src=http://i.imgur.com/WK8LYp7.png>
+
+<img src=http://i.imgur.com/DDAz8Cy.png>
