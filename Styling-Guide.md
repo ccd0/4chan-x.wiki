@@ -69,7 +69,7 @@ If you're porting a userstyle from an older 4chan X, the header is probably goin
 - The last shortcut is always `.menu-button`, the menu of the header which contains a few extra options. The triangle in the \<span\> element is not a character but instead a trick with border-radius.
 
 ### Scroll Marker
-*You should leave this alone*. The scroll marker lets 4chan X know where to scroll for unread posts.
+*You should leave this alone*. The scroll marker lets 4chan X know where to scroll for unread posts. It is not a visible element.
 
 ### Notifications
 See [Notifications](#notifications)
