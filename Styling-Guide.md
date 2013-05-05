@@ -3,7 +3,7 @@ Looking to port your userstyle from a v2-based fork to the current 4chan X? [See
 [General](#general)    
 [Document Classes](#document)    
 [Header](#header)    
-[Notifications(#notifications)    
+[Notifications](#notifications)    
 [Quick Reply](#quick-reply)   
 [Settings](#settings)   
 [Menu](#menu)    
@@ -72,4 +72,4 @@ If you're porting a userstyle from an older 4chan X, the header is probably goin
 *You should leave this alone*. The scroll marker lets 4chan X know where to scroll for unread posts.
 
 ### Notifications
-See [Notifications(#notifications)
+See [Notifications](#notifications)
