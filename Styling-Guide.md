@@ -124,3 +124,29 @@ Entries with submenus have the class `.has-submenu` and entries while hovered ha
 The submenu can be styled with `.submenu` if needed.
 
 ## <a name="posts"/> Posts
+- Your posts are given the class `.yourPost`, and given a red left border when Highlight Own Posts is enabled
+- Posts that quote you are given the class `.quotesYou` when Highlight Posts Quoting You is enabled
+- When Quote Threading is enabled, replies to other posts are moved into different `.threadContainer` elements that have a left-border to create the lines.
+- You will need to style `.hide-reply-button`, `.hide-thread-button`, and `.menu-button` if needed. Remember that if you position `.menu-button` that your CSS does not affect the header's menu button. Try something like `.reply .menu-button` for positioning.
+- Replies are `.reply`, OPs are `.op`. These are wrapped in `.replyContainer` and `.opContainer` respectively. These containers are given the class `.expanded-image` if they contain an expanded image, and `.noFile` if Fappe Tyme is enabled and the post has no image.
+- `#unread-line` is added before the first unread reply. Change the color with `border-color`
+
+## <a name="selectors"/> Selector Reference
+Here you can find the names of some selectors that have changed. This is not a definitive list, and you should still use Inspect Element for any remaining problems, but you should be able to replace the old selectors to get rid of many issues in porting a v2 userstyle.
+
+Old|New|&nbsp;
+---|---|-----------
+|#boardNavDesktop|#header-bar|The header|
+|.hide_thread_button|.hide-thread-button|Thread hiding button|
+|.hide_reply_button|.hide-reply-button|Reply hiding button|
+|.menu_button|.menu-button|Menu button|
+|.menu_button i|.menu-button .container|First child of menu button|
+|.settingsWindowLink|#settings-link|Settings link|
+|#dump|#dump-button|QR dump toggling button|
+|#stats|#thread-stats|Thread stats|
+|.captchaimg|.captcha-img|Captcha image container|
+|.userInfo|.persona|QR container for inputs|
+|.captcha|.has-captcha|QR indicator for captcha presence|
+|#imgControls label|.expand-all-shortcut|EAI shortcut|
+|#navtopright|#shortcuts|Shortcuts|
+|#spoilerLabel|#qr-spoiler-label|QR spoiler label|
