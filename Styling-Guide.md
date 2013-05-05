@@ -28,6 +28,7 @@ If you open your browser's element inspector (usually Inspect Element on right c
 Here's an explanation of some of the general classes 4chan X adds:
 - All v3 based 4chan X forks add a `fourchan-x` class to the document. You can use this if you want to support more than just 4chan X, like if 4chan Plus had a `#qr` that needed different styling from 4chan X's.
 - `gecko`, `webkit`, and `presto` are added to the document depending on if the user is using Firefox, Google Chrome, or Opera, respectively.
+- Theme classes are added depending on the user's choice of theme from the style selector. These are: `yotsuba`, `yotsuba-b`, `futaba`, `burichan`, `tomorrow`, and `photon`.
 - This is specific to this fork of 4chan X, but `index`, `thread`, and `catalog` are also added to the document to make things easier for you to style based on the type of page you're on.
   - `index` refers to the board index. For example, http://boards.4chan.org/g/
   - `thread` is added if you're inside a thread. For example, http://boards.4chan.org/g/res/33549921
