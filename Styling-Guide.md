@@ -3,6 +3,7 @@ Looking to port your userstyle from a v2-based fork to the current 4chan X? [See
 [General](#general)    
 [Document Classes](#document)    
 [Header](#header)    
+[Notifications(#notifications)    
 [Quick Reply](#quick-reply)   
 [Settings](#settings)   
 [Menu](#menu)    
@@ -57,3 +58,18 @@ If you're porting a userstyle from an older 4chan X, the header is probably goin
 - This is the container for the Custom and Full board lists. Whichever one is not showing is set to `[hidden]`. 
 - Links in either board list that match the current board are given the class `.current`.
 - Full board list will have a link `.hide-board-list-button` that looks like [-], clicking this shows the custom board list. In the Custom board list, `toggle-all` in Custom Board Navigation becomes a [+] `.show-board-list-button` link that will show the Full board list, as well.
+- You should try to only style `#board-list`, that way styling stays the same depending on the list the user chooses to show.
+
+### Shortcuts
+- This consists of many `.shortcut` elements and is set to `float: right;`
+- The [EAI] shortcut will have a lower opacity and the class `.expand-all-shortcut` when images are not expanded, and a higher opacity and the class `.contract-all-shortcut` when images are expanded
+- The [QR] shortcut, `.qr-shortcut`, toggles its opacity and the `disabled` class depending on if the Quick Reply is shown or not.
+- The [Settings] shortcut, `#settings-link`, is inside the menu in other 4chan X forks.
+- Inside threads, with `Updater and Stats in Header` enabled, `#updater` and `#thread-stats` will be placed in the header as shortcuts. You should try to leave the position up to the users.
+- The last shortcut is always `.menu-button`, the menu of the header which contains a few extra options. The triangle in the \<span\> element is not a character but instead a trick with border-radius.
+
+### Scroll Marker
+*You should leave this alone*. The scroll marker lets 4chan X know where to scroll for unread posts.
+
+### Notifications
+See [Notifications(#notifications)
