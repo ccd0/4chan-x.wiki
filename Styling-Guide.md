@@ -81,3 +81,15 @@ See [Notifications](#notifications).
 <img src=http://i.imgur.com/WK8LYp7.png>
 
 <img src=http://i.imgur.com/DDAz8Cy.png>
+
+`#notifications` only has one child: `.notifications`, which is given a second class depending on the type of notification:
+- `.success`: Green background. This is used for "Post successful!" and "____.png uploaded!" type of notifications.
+- '.info': Blue background. This is used for general info notifications, such as if an update to 4chan X was found.
+- '.warning': Orange background. General errors, like 'No file selected.' and connection error notifications.
+- '.error': Red background. This is for when things go horribly wrong! Hopefully you never see this.
+
+### <a name="quick-reply"/> Quick Reply
+
+<img src=http://i.imgur.com/GT0Y5N3.png>
+
+<img src=http://i.imgur.com/t2kdwDT.png>
