@@ -113,4 +113,4 @@ There shouldn't be anything extra to explain here. You might need to style \<fie
 
 <img src=http://i.imgur.com/WsP5UFm.png>
 
-<img src=http://i.imgur.com/WsP5UFm.png>
+<img src=http://i.imgur.com/yCkjj61.png>
