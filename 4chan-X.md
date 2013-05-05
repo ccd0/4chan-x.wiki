@@ -1,1 +1,0 @@
-4chan X is a 4chan enhancement script.
