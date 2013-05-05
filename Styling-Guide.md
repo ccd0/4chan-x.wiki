@@ -52,6 +52,8 @@ Example:
 
 If you're porting a userstyle from an older 4chan X, the header is probably going to be the most noticeable thing that breaks, and might take the most rewriting. You should take advantage of the document classes to move content up or down in your userstyle if you need to.
 
+You'll also probably notice that the header is given the class `.dialog`. This class is used by 4chan X to style `#header-bar`, `#menu`, `#qr`, and `#fourchanx-settings` all at once. Use this to your advantage!
+
 `#header-bar` has four children: `#board-list`, `#shortcuts`, `#scroll-marker`, and `#notifications`
 
 ### Board List
@@ -72,4 +74,4 @@ If you're porting a userstyle from an older 4chan X, the header is probably goin
 *You should leave this alone*. The scroll marker lets 4chan X know where to scroll for unread posts. It is not a visible element.
 
 ### Notifications
-See [Notifications](#notifications)
+See [Notifications](#notifications).
