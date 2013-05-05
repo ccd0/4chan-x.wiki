@@ -92,4 +92,4 @@ See [Notifications](#notifications).
 
 <img src=http://i.imgur.com/GT0Y5N3.png>
 
-<img src=http://i.imgur.com/t2kdwDT.png>
+<img src=http://i.imgur.com/VLMk2eQ.png>
