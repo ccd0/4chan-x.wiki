@@ -7,6 +7,7 @@ Looking to port your userstyle from a v2-based fork to the current 4chan X? [See
 [Settings](#settings)   
 [Menu](#menu)    
 [Posts](#posts)      
+[Selector Reference](#selectors)
 
 ### <a name="general"/> General
 First thing's first: You're going to need a general knowledge of CSS in order to style 4chan X.
