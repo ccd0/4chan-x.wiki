@@ -3,7 +3,7 @@
 ### Why should I use this over the inline extension?
 Because you like it better. Many of those who use the inline extension don't want a ton of extra features, so I'm not going to try to sell my fork to them. Sorry.
 ### Why don't you just contribute with Mayhem or ihavenoface and make one great userscript?
-They both have me blocked, and Mayhem also has Zixaphir blocked. We are of course always willing, so it relies entirely on them.
+See: https://github.com/MayhemYDG/4chan-x/issues/1083 Kinda makes it hard.
 ### How do I disable the header?
 Uncheck `Fixed Header`
 
