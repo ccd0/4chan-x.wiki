@@ -31,7 +31,7 @@ Disable `Updater and Stats in Header`
 
 ### Why can't I make the thread watcher stay at the top of the page?
 
-You can change the CSS with `#watcher { position: absolute !important; }` but this will have issues with dragging it around, so be warned.
+You should update. As of v1.1.13, the watcher is now hidden until the [Watcher] shortcut is clicked. This means it won't be following you around the page, and you can bring it up only when you want.
 
 ### Are there any userstyles that support this fork?
 Currently the only known one is [Stilig](https://github.com/RiDeag/Stilig).
