@@ -3,7 +3,7 @@
 ### Why should I use this over the inline extension?
 Because you like it better. Many of those who use the inline extension don't want a ton of extra features, so I'm not going to try to sell my fork to them. Sorry.
 ### Why don't you just contribute with Mayhem or ihavenoface and make one great userscript?
-See: https://github.com/MayhemYDG/4chan-x/issues/1083 Kinda makes it hard.
+Mayhem has both of us blocked because he thinks of us as "drama queens/attention whores/parasites." ihavenoface has me blocked over an argument on his fork. Either way, it's just not happening. Any other developers out there that want to contribute is 100% welcome to. Fork 4chan X, send some pull requests, and be active on our issue tracker, and you'll get full credit as a contributor to our fork.
 ### How do I disable the header?
 Uncheck `Fixed Header`
 
