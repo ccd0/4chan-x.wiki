@@ -11,37 +11,37 @@ This fork was originally made in response to 4chan Style Script and OneeChan, an
 *** Feature Comparison
 |        |MayhemYDG|ihavenoface|seaweedchan/zixaphir|zixaphir|
 |--------|---------|-----------|--------------------|--------|
-|Image Replace (prefetching)|✘|✔|✔|✔|
-|User ID coloring|✘|✔|✔|✔|
-|Theming|✘|✘|✘|✔ Forced|
-|Mascots|✘|✘|✘|✔|
-|Email emoji¹|✘|✘|✔ No ponies|✔|
-|Quote Threading|✘|✘|✔|✔|
-|Embedding|✘|✘|✔|✔|
-|Linkification|✘|✘|✔|✔|
-|Link Titles|✘|✘|✔|✔|
-|QR Header Shortcut|✔ Forced|✔ Forced|✔ Optional|✘|
-|"Reply to Thread" link|✘|✘|✔|✘ Has a permanent QR instead|
-|Fappe Tyme²|✘|✘|✔|✔|
-|Updater and Stats in Header³|✘|✘|✔ Optional|✔ Optional|
+|Image Replace (prefetching)| |✔|✔|✔|
+|User ID coloring| |✔|✔|✔|
+|Theming| | | |✔ Forced|
+|Mascots| | | |✔|
+|Email emoji¹| | |✔ No ponies|✔|
+|Quote Threading| | |✔|✔|
+|Embedding| | |✔|✔|
+|Linkification| | |✔|✔|
+|Link Titles| | |✔|✔|
+|QR Header Shortcut|✔ Forced|✔ Forced|✔ Optional| |
+|"Reply to Thread" link| | |✔|  Has a permanent QR instead|
+|Fappe Tyme²| | |✔|✔|
+|Updater and Stats in Header³| | |✔ Optional|✔ Optional|
 |Post Success! notifications|✔ Forced|✔ Forced|✔ Optional|✔ Optional|
-|Does not /require/ flexbox|✘|✘|✔|✔|
+|Does not /require/ flexbox| | |✔|✔|
 |Fixed header|✔ Forced|✔ Forced|✔ Optional|✔ Optional|
-|4chan Style Script support|✘|✘|✘|-|
+|4chan Style Script support| | | |-|
 |Thread Updater minimum|5 seconds|1 second|1 second|1 second|
 |Increasing updater intervals|✔ Forced|✔ Forced|✔ Optional|✔ Optional|
-|Link to 4chan Pass|✘|✘|✔|✔|
-|Own Post Highlighting|✘|✘|✔|✘|
-|Posts Quoting You Highlighting|✘|✘|✔|✘|
-|Esc keybind doesnt close Persistent QR|✘|✘|✔|✘|
-|Toggle sage keybind|✘|✘|✔|✘ Inserts, does not toggle|
-|Catalog keybind|✘|✘|✔|✘|
-|Header auto-hide toggle keybind|✘|✘|✔|✘|
-|Custom Navigation toggle keybind|✘|✘|✘|✔|
-|Ad blocking|✘|✘|✘|✔|
-|Vertical auto-hidden QR|✘|✘|✘|✔|
-|Hide Filtered Backlinks option|✘|✘|✔|✔|
-|Archive selection|✘|✘|✔|✔|
+|Link to 4chan Pass| | |✔|✔|
+|Own Post Highlighting| | |✔| |
+|Posts Quoting You Highlighting| | |✔| |
+|Esc keybind doesnt close Persistent QR| | |✔| |
+|Toggle sage keybind| | |✔|  Inserts, does not toggle|
+|Catalog keybind| | |✔| |
+|Header auto-hide toggle keybind| | |✔| |
+|Custom Navigation toggle keybind| | | |✔|
+|Ad blocking| | | |✔|
+|Vertical auto-hidden QR| | | |✔|
+|Hide Filtered Backlinks option| | |✔|✔|
+|Archive selection| | |✔|✔|
 
 *** Pulse meta info (April 4th 2013 - May 4th 2013)
 |        |MayhemYDG|ihavenoface|seaweedchan/zixaphir|zixaphir|
