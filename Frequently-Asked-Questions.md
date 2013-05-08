@@ -33,6 +33,10 @@ Disable `Updater and Stats in Header`
 
 You should update. As of v1.1.13, the watcher is now hidden until the [Watcher] shortcut is clicked. This means it won't be following you around the page, and you can bring it up only when you want.
 
+### Why doesn't make Check for Updates option work?
+
+As of v1.1.16, it checks just once a day. Users of NoScript might not see the notification because it loads a `latest.js` script from our Github. Greasemonkey auto-updating didn't work until v1.1.15 because it didn't point to the right URL.
+
 ### Are there any userstyles that support this fork?
 Currently the only known one is [Stilig](https://github.com/RiDeag/Stilig).
 
