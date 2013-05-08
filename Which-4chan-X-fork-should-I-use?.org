@@ -41,7 +41,7 @@ This fork was originally made in response to 4chan Style Script and OneeChan, an
 |Ad blocking| | | |✔|
 |Vertical auto-hidden QR| | | |✔|
 |Hide Filtered Backlinks option| | |✔|✔|
-|Archive selection| | |✔|✔|
+|Thread watcher hiding| | |✔|✔|
 
 *** Pulse meta info (April 4th 2013 - May 4th 2013)
 |        |MayhemYDG|ihavenoface|seaweedchan/zixaphir|zixaphir|
