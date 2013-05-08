@@ -31,9 +31,9 @@ Disable `Updater and Stats in Header`
 
 ### Why can't I make the thread watcher stay at the top of the page?
 
-You should update. As of v1.1.13, the watcher is now hidden until the [Watcher] shortcut is clicked. This means it won't be following you around the page, and you can bring it up only when you want.
+You should update. As of v1.1.13, the watcher is now hidden until the [Watcher] shortcut is clicked. This means it won't be following you around the page, and you can bring it up only when you want. As of v1.1.16, you can also enable the `Persistent Thread Watcher` option if you want the old behavior.
 
-### Why doesn't make Check for Updates option work?
+### Why doesn't my Check for Updates option work?
 
 As of v1.1.16, it checks just once a day. Users of NoScript might not see the notification because it loads a `latest.js` script from our Github. Greasemonkey auto-updating didn't work until v1.1.15 because it didn't point to the right URL.
 
