@@ -43,6 +43,7 @@ Example:
 *Document classes added:*    
 - `autohide` - Added if the header is set to auto-hide.
 - `fixed` - Added if the header is set to Fixed.
+- `centered-links` - Added if Centered Links is enabled to change the board list justification
 - `top` - Added if Bottom Header is disabled, and thus the header is at the top of the page.
 - `bottom` - Added if Bottom Header is enabled, and thus the header is at the bottom of the page.
 
