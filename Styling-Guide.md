@@ -99,6 +99,7 @@ Note: When the QR is closed with the close button, it is not removed from the DO
 
 `#qr` is given a few different extra classes:
 - `.has-captcha` if the user is not using a 4chan Pass. If you are specifying the height of different elements in the Quick Reply, they might need to be changed for 4chan Pass users. You can delete the `.has-captcha` class and the `.captcha-img` and `.captcha-input` nodes manually in your browser's element inspector if you don't have a 4chan Pass.
+- `.has-spoiler` if you're on a board that supports file spoilers. This class is *only* added in this fork.
 - `.has-focus` if any input in the QR is focused. This can be used if you want to create your own functionality for the QR, such as how 4chan Style Script's `Fade` Post Form option works.
 - `.autohide` if the auto-hide checkbox is checked
 
