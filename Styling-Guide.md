@@ -143,7 +143,7 @@ Old|New|&nbsp;
 |.hide_thread_button|.hide-thread-button|Thread hiding button|
 |.hide_reply_button|.hide-reply-button|Reply hiding button|
 |.menu_button|.menu-button|Menu button|
-|.menu_button i|.menu-button .container|First child of menu button|
+|.menu_button span|.menu-button i|First child of menu button|
 |.settingsWindowLink|#settings-link|Settings link|
 |#dump|#dump-button|QR dump toggling button|
 |#stats|#thread-stats|Thread stats|
