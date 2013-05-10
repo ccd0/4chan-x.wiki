@@ -70,6 +70,7 @@ You'll also probably notice that the header is given the class `.dialog`. This c
 - The [Settings] shortcut, `#settings-link`, is inside the menu in other 4chan X forks.
 - Inside threads, with `Updater and Stats in Header` enabled, `#updater` and `#thread-stats` will be placed in the header as shortcuts. You should try to leave the position up to the users.
 - The last shortcut is always `.menu-button`, the menu of the header which contains a few extra options. The triangle in the \<span\> element is not a character but instead a trick with border-radius.
+- As of v1.1.19, the brackets around shortcuts are added as `.shortcut::before` and `.shortcut::after` for easy removal in userstyles.
 
 ### Scroll Marker
 *You should leave this alone*. The scroll marker lets 4chan X know where to scroll for unread posts. It is not a visible element.
