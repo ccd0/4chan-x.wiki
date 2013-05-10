@@ -43,6 +43,7 @@ This fork was originally made in response to 4chan Style Script and OneeChan, an
 |Hide Filtered Backlinks option| | |✔|✔|
 |Thread watcher hiding| | |✔|✔|
 |External catalog support| | |✔|✔|
+|External links in custom nav| | |✔|✔|
 
 *** Pulse meta info (April 4th 2013 - May 4th 2013)
 |        |MayhemYDG|ihavenoface|seaweedchan/zixaphir|zixaphir|
