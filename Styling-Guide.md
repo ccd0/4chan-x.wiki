@@ -153,3 +153,4 @@ Old|New|&nbsp;
 |#imgControls label|.expand-all-shortcut|EAI shortcut|
 |#navtopright|#shortcuts|Shortcuts|
 |#spoilerLabel|#qr-spoiler-label|QR spoiler label|
+|.favicon|.watch-thread-link|Watch thread toggle (this fork only)|
