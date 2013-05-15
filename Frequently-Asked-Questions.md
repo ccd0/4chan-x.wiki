@@ -33,6 +33,17 @@ Disable `Updater and Stats in Header`
 
 You should update. As of v1.1.13, the watcher is now hidden until the [Watcher] shortcut is clicked. This means it won't be following you around the page, and you can bring it up only when you want. As of v1.1.16, you can also enable the `Persistent Thread Watcher` option if you want the old behavior.
 
+### I hate the new heart! How do I get the old watcher icon back?
+```
+.watch-thread-link { 
+    background-image: url('data:image/gif;base64,R0lGODlhEAAQAJEAAAAAAP///9vb2////yH5BAEAAAMALAAAAAAQABAAAAIvnI+pq+D9DBAUoFkPFnbs7lFZKIJOJJ3MyraoB14jFpOcVMpzrnF3OKlZYsMWowAAOw==') !important;
+    opacity: 1 !important;
+}
+.watch-thread-link.watched { 
+    background-image: url('http://static.4chan.org/image/favicon-ws.ico') !important;
+}
+```
+
 ### Why doesn't my Check for Updates option work?
 
 As of v1.1.16, it checks just once a day. Users of NoScript might not see the notification because it loads a `latest.js` script from our Github. Greasemonkey auto-updating didn't work until v1.1.15 because it didn't point to the right URL.
