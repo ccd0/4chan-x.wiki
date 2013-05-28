@@ -31,7 +31,7 @@ This fork was originally made in response to 4chan Style Script and OneeChan, an
 |Thread Updater minimum|5 seconds|1 second|1 second|1 second|
 |Increasing updater intervals|✔ Forced| |✔ Optional|✔ Optional|
 |Link to 4chan Pass| | |✔|✔|
-|Own Post Highlighting| | |✔| |
+|Own Post Highlighting| | |✔|✔|
 |Posts Quoting You Highlighting| | |✔| |
 |Esc keybind doesnt close Persistent QR| | |✔| |
 |Toggle sage keybind| |✔|✔|  Inserts, does not toggle|
