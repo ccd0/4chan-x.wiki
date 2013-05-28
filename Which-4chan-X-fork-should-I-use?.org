@@ -32,7 +32,7 @@ This fork was originally made in response to 4chan Style Script and OneeChan, an
 |Increasing updater intervals|✔ Forced| |✔ Optional|✔ Optional|
 |Link to 4chan Pass| | |✔|✔|
 |Own Post Highlighting| | |✔|✔|
-|Posts Quoting You Highlighting| | |✔| |
+|Posts Quoting You Highlighting| | |✔|✔|
 |Esc keybind doesnt close Persistent QR| | |✔|✔|
 |Toggle sage keybind| |✔|✔|✔|
 |Catalog keybind| | |✔|✔|
