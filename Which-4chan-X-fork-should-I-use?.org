@@ -33,10 +33,10 @@ This fork was originally made in response to 4chan Style Script and OneeChan, an
 |Link to 4chan Pass| | |✔|✔|
 |Own Post Highlighting| | |✔|✔|
 |Posts Quoting You Highlighting| | |✔| |
-|Esc keybind doesnt close Persistent QR| | |✔| |
+|Esc keybind doesnt close Persistent QR| | |✔|✔|
 |Toggle sage keybind| |✔|✔|  Inserts, does not toggle|
-|Catalog keybind| | |✔| |
-|Header auto-hide toggle keybind| | |✔| |
+|Catalog keybind| | |✔|✔|
+|Header auto-hide toggle keybind| | |✔|✔|
 |Custom Navigation toggle keybind| | | |✔|
 |Ad blocking| | | |✔|
 |Vertical auto-hidden QR| | | |✔|
