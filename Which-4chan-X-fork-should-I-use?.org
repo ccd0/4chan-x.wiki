@@ -34,7 +34,7 @@ This fork was originally made in response to 4chan Style Script and OneeChan, an
 |Own Post Highlighting| | |✔|✔|
 |Posts Quoting You Highlighting| | |✔| |
 |Esc keybind doesnt close Persistent QR| | |✔|✔|
-|Toggle sage keybind| |✔|✔|  Inserts, does not toggle|
+|Toggle sage keybind| |✔|✔|✔|
 |Catalog keybind| | |✔|✔|
 |Header auto-hide toggle keybind| | |✔|✔|
 |Custom Navigation toggle keybind| | | |✔|
