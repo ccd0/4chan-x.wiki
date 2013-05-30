@@ -14,9 +14,9 @@ Uncheck `Custom Board Navigation`
 
 <img src=http://i.imgur.com/HWlhvOz.png>
 
-### How do I get image prefetching?
+### How do I get always-on image prefetching?
 
-Enable `Replace GIF`, `Replace JPG`, and `Replace PNG`. These are meant to replace the thumbnails with high quality versions, but they also serve as image prefetching.
+Enable `Replace GIF`, `Replace JPG`, and `Replace PNG`. These are meant to replace the thumbnails with high quality versions, but they also serve as always-on image prefetching.
 
 <img src=http://i.imgur.com/0Uc3lQS.png>
 
