@@ -12,6 +12,7 @@ This fork was originally made in response to 4chan Style Script and OneeChan, an
 |        |MayhemYDG's 4chan X|ihavenoface's 4chan X|seaweedchan/zixaphir's 4chan X|zixaphir's Appchan X|
 |--------|---------|-----------|--------------------|--------|
 |Image Replace (prefetching)| |✔|✔|✔|
+|Per-Thread Image Prefetching| | |✔|✔|
 |User ID coloring| |✔|✔|✔|
 |Theming| | | |✔ Forced|
 |Mascots| | | |✔|
