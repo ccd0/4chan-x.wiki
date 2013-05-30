@@ -27,7 +27,6 @@ This fork was originally made in response to 4chan Style Script and OneeChan, an
 |Post Success! notifications|✔ Forced|✔ Forced|✔ Optional|✔ Optional|
 |Does not /require/ flexbox| | |✔|✔|
 |Fixed header|✔ Forced|✔ Forced|✔ Optional|✔ Optional|
-|4chan Style Script support| | | |-|
 |Thread Updater minimum|5 seconds|1 second|1 second|1 second|
 |Increasing updater intervals|✔ Forced| |✔ Optional|✔ Optional|
 |Link to 4chan Pass| | |✔|✔|
