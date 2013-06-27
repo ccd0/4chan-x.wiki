@@ -24,6 +24,10 @@ Enable `Replace GIF`, `Replace JPG`, and `Replace PNG`. These are meant to repla
 
 I have no idea. Buy me a Mac and I'll find out.
 
+### Why do you not have an official Opera Next extension like Mayhem does?
+
+I did, and maintained it for about a month until the Opera devs decided to pull it after deciding embedding external javascript was not allowed (which would mean we'd have to pull our entire Embedding option). This plus the fact that the review process for every individual version took about 5 days, led me to the decision to drop both 4chan X and OneeChan's Opera extension and instead point Opera users to the Chrome extension which does not have these restrictions.
+
 ### Why can't I move my updater and thread stats from the header?
 Disable `Updater and Stats in Header`
 
