@@ -28,6 +28,14 @@ I have no idea. Buy me a Mac and I'll find out.
 
 I did, and maintained it for about a month until the Opera devs decided to pull it after deciding embedding external javascript was not allowed (which would mean we'd have to pull our entire Embedding option). This plus the fact that the review process for every individual version took about 5 days, led me to the decision to drop both 4chan X and OneeChan's Opera extension and instead point Opera users to the Chrome extension which does not have these restrictions.
 
+### What does '4chan X encountered an error while posting. Please try again.' mean?
+It means one of the following happened:
+* A connection error with sys.4chan.org happened: **very likely**, 4chan shits itself frequently so keep trying.
+* A connection error with your network happened: **unlikely**.
+* For technical reasons, 4chan X couldn't differentiate between a connection error and a ban: **very unlikely**.
+* The image you're trying to post no longer exists.
+
+
 ### Why can't I move my updater and thread stats from the header?
 Disable `Updater and Stats in Header`
 
