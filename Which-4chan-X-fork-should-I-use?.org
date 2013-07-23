@@ -18,7 +18,7 @@ This fork was originally made in response to 4chan Style Script and OneeChan, an
 |Mascots| | | |✔|
 |Email emoji¹| | |✔ No ponies|✔|
 |Quote Threading| | |✔|✔|
-|Embedding| | |✔|✔|
+|Embedding|[[https://github.com/MayhemYDG/4chan-x/pull/1164][In progress]]|✔|✔|✔|
 |Linkification|[[https://github.com/MayhemYDG/4chan-x/pull/1164][In progress]]|✔|✔|✔|
 |Link Titles| | |✔|✔|
 |QR Header Shortcut|✔ Forced|✔ Forced|✔ Optional|✔ Optional|
