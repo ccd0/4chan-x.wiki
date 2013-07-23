@@ -20,7 +20,7 @@ This fork was originally made in response to 4chan Style Script and OneeChan, an
 |Quote Threading| | |✔|✔|
 |Embedding|[[https://github.com/MayhemYDG/4chan-x/pull/1164][In progress]]|✔|✔|✔|
 |Linkification|[[https://github.com/MayhemYDG/4chan-x/pull/1164][In progress]]|✔|✔|✔|
-|Link Titles| | |✔|✔|
+|Link Titles|[[https://github.com/MayhemYDG/4chan-x/pull/1164][In progress]]|✔|✔|✔|
 |QR Header Shortcut|✔ Forced|✔ Forced|✔ Optional|✔ Optional|
 |"Reply to Thread" link| | |✔|✔|
 |Fappe Tyme²| | |✔|✔|
