@@ -33,7 +33,7 @@ It means one of the following happened:
 * A connection error with sys.4chan.org happened: **very likely**, 4chan shits itself frequently so keep trying.
 * A connection error with your network happened: **unlikely**.
 * For technical reasons, 4chan X couldn't differentiate between a connection error and a ban: **very unlikely**.
-* The image you're trying to post no longer exists.
+* The image you're trying to post has ceased to exist.
 
 
 ### Why can't I move my updater and thread stats from the header?
