@@ -13,13 +13,13 @@ This fork was originally made in response to 4chan Style Script and OneeChan, an
 |--------|---------|-----------|--------------------|--------|
 |Image Replace (prefetching)| |✔|✔|✔|
 |Per-Thread Image Prefetching| | |✔|✔|
-|User ID coloring| |✔|✔|✔|
+|User ID coloring|✔|✔|✔|✔|
 |Theming| | | |✔ Forced|
 |Mascots| | | |✔|
 |Email emoji¹| | |✔ No ponies|✔|
 |Quote Threading| | |✔|✔|
 |Embedding|[[https://github.com/MayhemYDG/4chan-x/pull/1164][In progress]]|✔|✔|✔|
-|Linkification|[[https://github.com/MayhemYDG/4chan-x/pull/1164][In progress]]|✔|✔|✔|
+|Linkification|✔|✔|✔|✔|
 |Link Titles|[[https://github.com/MayhemYDG/4chan-x/pull/1164][In progress]]|✔|✔|✔|
 |QR Header Shortcut|✔ Forced|✔ Forced|✔ Optional|✔ Optional|
 |"Reply to Thread" link| | |✔|✔|
