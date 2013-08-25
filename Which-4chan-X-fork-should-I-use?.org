@@ -24,6 +24,8 @@ This fork was originally made in response to 4chan Style Script and OneeChan, an
 |QR Header Shortcut|✔ Forced|✔ Forced|✔ Optional|✔ Optional|
 |"Reply to Thread" link| | |✔|✔|
 |Fappe Tyme²| | |✔|✔|
+|Werk Tyme²| | |✔|✔|
+|Gallery²| | |✔|✔|
 |Updater and Stats in Header³| | |✔ Optional|✔ Optional|
 |Post Success! notifications|✔ Forced|✔ Forced|✔ Optional|✔ Optional|
 |Does not /require/ flexbox| | |✔|✔|
@@ -54,6 +56,6 @@ This fork was originally made in response to 4chan Style Script and OneeChan, an
 
 ¹ Email emoji adds small images next to names when certain emails are used, such as [[https://raw.github.com/seaweedchan/4chan-x/master/src/General/img/emoji/neko.png]] for neko
 
-² Fappe Tyme adds a toggle option in the header menu to hide all posts that do not contain images
+² Fappe Tyme adds a toggle option in the header menu to hide all posts that do not contain images, Werk Tyme hides all images, and Gallery displays all images in the thread in a compact interface designed for easy image viewing
 
 ³ Updater and Stats in Header option optionally adds the updater and stats into the header instead of being stuck to the corners and positioned relatively
