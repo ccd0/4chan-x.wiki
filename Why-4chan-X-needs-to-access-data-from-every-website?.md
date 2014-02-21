@@ -1,6 +1,6 @@
 Because I've recently introduced a new feature, post images directly from an url, instead of having to download the image, upload it and then delete it.
 
-This is only used [in the QR.coffee, and to be precise in the HandleUrl function](https://github.com/Spittie/4chan-x/blob/master/src/Posting/QR.coffee#L295). Nowhere else. If you don't trust me, then just check the source by yourself.
+This is only used [in the QR.coffee file, and to be precise in the HandleUrl function](https://github.com/Spittie/4chan-x/blob/master/src/Posting/QR.coffee#L295). Nowhere else. If you don't trust me, then just check the source by yourself.
 
 Let's make one thing clear: this feature allow to upload directly from an url from OS that don't support that (every Linux DE, as far as I know), and it's nicer to use even if the OS support it (Windows). I also use it. So I'm not going to remove it.
 
