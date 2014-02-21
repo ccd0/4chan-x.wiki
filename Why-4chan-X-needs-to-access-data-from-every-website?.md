@@ -4,7 +4,7 @@ This is only used [in the QR.coffee file, and to be precise in the HandleUrl fun
 
 Let's make one thing clear: this feature allow to upload directly from an url from OS that don't support that (every Linux DE, as far as I know), and it's nicer to use even if the OS support it (Windows). I also use it. So I'm not going to remove it.
 
-Does 4chan X spies on your data? Absolutely not. As I said before, if you don't trust me you can also check the source (or every request your browser does). Note also that it's "access data from every website", not "run on every website", which mean that I can't run the script on any pages I want. I'll I can do is to load some remote resources.
+Does 4chan X spies on your data? Absolutely not. As I said before, if you don't trust me you can also check the source (or every request your browser does). Note also that it's "access data from every website", not "run on every website", which mean that I can't run the script on any pages I want. All I can do is to load some remote resources.
 
 **I don't like it.**
 
