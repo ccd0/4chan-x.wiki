@@ -11,16 +11,19 @@ Does 4chan X spies on your data? Absolutely not. As I said before, if you don't 
 Fine, you can easily remove it from the source by yourself. All you really need to do is to edit [Chrome's manifest.json](https://github.com/Spittie/4chan-x/blob/master/src/General/meta/manifest.json) or [Greasemonkey's metadata.js](https://github.com/Spittie/4chan-x/blob/master/src/General/meta/metadata.js), and then [build the script](https://github.com/ihavenoface/4chan-x/blob/v3/CONTRIBUTING.md).
 
 For Chrome, you need to remove those two lines:
-`    "http://*/",
 
-    "https://*/"`
+`    "http://*/",`
+
+`    "https://*/"`
+
 
 For Firefox:
-`// @grant GM_xmlhttpRequest
 
-// @updateURL
+`// @grant GM_xmlhttpRequest`
 
-// @downloadURL`
+`// @updateURL`
+
+`// @downloadURL`
 
 Then, you'll still have "post from url" icon, but it will not work if you try to use it (well, it will ask you for an url, but not load it).
 Removing the icon is a bit more work, and anyone interested can start from [this commit](https://github.com/Spittie/4chan-x/commit/f0bd6b1b04e5f6154427deb9edfc3276fe8acc53)
