@@ -12,13 +12,20 @@ Fine, you can easily remove it from the source by yourself. All you really need 
 
 For Chrome, you need to remove those two lines:
 `    "http://*/",
+
     "https://*/"`
 
-For Firefox, just this one:
-`// @grant GM_xmlhttpRequest`
+For Firefox:
+`// @grant GM_xmlhttpRequest
+
+// @updateURL
+
+// @downloadURL`
 
 Then, you'll still have "post from url" icon, but it will not work if you try to use it (well, it will ask you for an url, but not load it).
 Removing the icon is a bit more work, and anyone interested can start from [this commit](https://github.com/Spittie/4chan-x/commit/f0bd6b1b04e5f6154427deb9edfc3276fe8acc53)
+
+Note: after this, you're own your own for updates. You'll have to manually check, and edit the script manually every time.
 
 **I don't want to do all of this**
 
