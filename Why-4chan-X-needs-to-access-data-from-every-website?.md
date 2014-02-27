@@ -38,5 +38,6 @@ There are several forks of 4chan X, many of them without this feature. Just choo
 * [ihavenoface](http://ihavenoface.github.io/4chan-x/)
 * [Mayhem](https://4chan-x.just-believe.in/)
 * [LoadLetter](https://github.com/loadletter/4chan-x)
+* [WhatIsThisImNotGoodWithComputers](https://github.com/WhatIsThisImNotGoodWithComputers/4chan-x)
 
 If you trust Zixaphir more than me, [AppChan X](http://zixaphir.github.io/appchan-x/) has the same feature.
