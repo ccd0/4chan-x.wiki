@@ -50,56 +50,56 @@ You should update. As of v1.1.13, the watcher is now hidden until the [Watcher] 
 [Stilig](https://github.com/RiDeag/Stilig) worked with seaweedchan's fork. I haven't tested it with this one.
 
 ### What emoji are there?
-<img src=https://raw.github.com/seaweedchan/4chan-x/master/src/General/img/emoji/appchan-sage.png><img src=https://raw.github.com/seaweedchan/4chan-x/master/src/General/img/emoji/SS-sage.png> - *sage*
+<img src=https://ccd0.github.io/4chan-x/src/General/img/emoji/appchan-sage.png><img src=https://ccd0.github.io/4chan-x/src/General/img/emoji/SS-sage.png> - *sage*
 
-<img src=https://raw.github.com/seaweedchan/4chan-x/master/src/General/img/emoji/arch.png> - *arch*
+<img src=https://ccd0.github.io/4chan-x/src/General/img/emoji/arch.png> - *arch*
 
-<img src=https://raw.github.com/seaweedchan/4chan-x/master/src/General/img/emoji/baka.png> - *baka*
+<img src=https://ccd0.github.io/4chan-x/src/General/img/emoji/baka.png> - *baka*
 
-<img src=https://raw.github.com/seaweedchan/4chan-x/master/src/General/img/emoji/centos.png> - *centos*
+<img src=https://ccd0.github.io/4chan-x/src/General/img/emoji/centos.png> - *centos*
 
-<img src=https://raw.github.com/seaweedchan/4chan-x/master/src/General/img/emoji/crunchbang.png> - *crunchbang*
+<img src=https://ccd0.github.io/4chan-x/src/General/img/emoji/crunchbang.png> - *crunchbang*
 
-<img src=https://raw.github.com/seaweedchan/4chan-x/master/src/General/img/emoji/debian.png> - *debian*
+<img src=https://ccd0.github.io/4chan-x/src/General/img/emoji/debian.png> - *debian*
 
-<img src=https://raw.github.com/seaweedchan/4chan-x/master/src/General/img/emoji/fedora.png> - *fedora*
+<img src=https://ccd0.github.io/4chan-x/src/General/img/emoji/fedora.png> - *fedora*
 
-<img src=https://raw.github.com/seaweedchan/4chan-x/master/src/General/img/emoji/freebsd.png> - *freebsd*
+<img src=https://ccd0.github.io/4chan-x/src/General/img/emoji/freebsd.png> - *freebsd*
 
-<img src=https://raw.github.com/seaweedchan/4chan-x/master/src/General/img/emoji/gentoo.png> - *gentoo*
+<img src=https://ccd0.github.io/4chan-x/src/General/img/emoji/gentoo.png> - *gentoo*
 
-<img src=https://raw.github.com/seaweedchan/4chan-x/master/src/General/img/emoji/gnu.png> - *gnu*
+<img src=https://ccd0.github.io/4chan-x/src/General/img/emoji/gnu.png> - *gnu*
 
-<img src=https://raw.github.com/seaweedchan/4chan-x/master/src/General/img/emoji/madotsuki.png> - *madotsuki*
+<img src=https://ccd0.github.io/4chan-x/src/General/img/emoji/madotsuki.png> - *madotsuki*
 
-<img src=https://raw.github.com/seaweedchan/4chan-x/master/src/General/img/emoji/mint.png> - *mint*
+<img src=https://ccd0.github.io/4chan-x/src/General/img/emoji/mint.png> - *mint*
 
-<img src=https://raw.github.com/seaweedchan/4chan-x/master/src/General/img/emoji/neko.png> - *neko*
+<img src=https://ccd0.github.io/4chan-x/src/General/img/emoji/neko.png> - *neko*
 
-<img src=https://raw.github.com/seaweedchan/4chan-x/master/src/General/img/emoji/openbsd.png> - *openbsd*
+<img src=https://ccd0.github.io/4chan-x/src/General/img/emoji/openbsd.png> - *openbsd*
 
-<img src=https://raw.github.com/seaweedchan/4chan-x/master/src/General/img/emoji/osx.png> - *osx*
+<img src=https://ccd0.github.io/4chan-x/src/General/img/emoji/osx.png> - *osx*
 
-<img src=https://raw.github.com/seaweedchan/4chan-x/master/src/General/img/emoji/plan9.png> - *plan9*
+<img src=https://ccd0.github.io/4chan-x/src/General/img/emoji/plan9.png> - *plan9*
 
-<img src=https://raw.github.com/seaweedchan/4chan-x/master/src/General/img/emoji/ponyo.png> - *ponyo*
+<img src=https://ccd0.github.io/4chan-x/src/General/img/emoji/ponyo.png> - *ponyo*
 
-<img src=https://raw.github.com/seaweedchan/4chan-x/master/src/General/img/emoji/rabite.png> - *rabite*
+<img src=https://ccd0.github.io/4chan-x/src/General/img/emoji/rabite.png> - *rabite*
 
-<img src=https://raw.github.com/seaweedchan/4chan-x/master/src/General/img/emoji/rhel.png> - *rhel*
+<img src=https://ccd0.github.io/4chan-x/src/General/img/emoji/rhel.png> - *rhel*
 
-<img src=https://raw.github.com/seaweedchan/4chan-x/master/src/General/img/emoji/sabayon.png> - *sabayon*
+<img src=https://ccd0.github.io/4chan-x/src/General/img/emoji/sabayon.png> - *sabayon*
 
-<img src=https://raw.github.com/seaweedchan/4chan-x/master/src/General/img/emoji/sakamoto.png> - *sakamoto*
+<img src=https://ccd0.github.io/4chan-x/src/General/img/emoji/sakamoto.png> - *sakamoto*
 
-<img src=https://raw.github.com/seaweedchan/4chan-x/master/src/General/img/emoji/sega.png> - *sega*
+<img src=https://ccd0.github.io/4chan-x/src/General/img/emoji/sega.png> - *sega*
 
-<img src=https://raw.github.com/seaweedchan/4chan-x/master/src/General/img/emoji/slackware.png> - *slackware*
+<img src=https://ccd0.github.io/4chan-x/src/General/img/emoji/slackware.png> - *slackware*
 
-<img src=https://raw.github.com/seaweedchan/4chan-x/master/src/General/img/emoji/trisquel.png> - *trisquel*
+<img src=https://ccd0.github.io/4chan-x/src/General/img/emoji/trisquel.png> - *trisquel*
 
-<img src=https://raw.github.com/seaweedchan/4chan-x/master/src/General/img/emoji/ubuntu.png> - *ubuntu*
+<img src=https://ccd0.github.io/4chan-x/src/General/img/emoji/ubuntu.png> - *ubuntu*
 
-<img src=https://raw.github.com/seaweedchan/4chan-x/master/src/General/img/emoji/windows.png> - *windows*
+<img src=https://ccd0.github.io/4chan-x/src/General/img/emoji/windows.png> - *windows*
 
-<img src=https://raw.github.com/seaweedchan/4chan-x/master/src/General/img/emoji/yuno.png> - *yuno*
+<img src=https://ccd0.github.io/4chan-x/src/General/img/emoji/yuno.png> - *yuno*
