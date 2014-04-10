@@ -18,10 +18,6 @@ Enable `Replace GIF`, `Replace JPG`, and `Replace PNG`. These are meant to repla
 
 I have no idea. Buy me a Mac and I'll find out.
 
-### Why do you not have an official Opera Next extension like Mayhem does?
-
-I did, and maintained it for about a month until the Opera devs decided to pull it after deciding embedding external javascript was not allowed (which would mean we'd have to pull our entire Embedding option). This plus the fact that the review process for every individual version took about 5 days, led me to the decision to drop both 4chan X and OneeChan's Opera extension and instead point Opera users to the Chrome extension which does not have these restrictions.
-
 ### What does '4chan X encountered an error while posting. Please try again.' mean?
 It means one of the following happened:
 * A connection error with sys.4chan.org happened: **very likely**, 4chan shits itself frequently so keep trying.
@@ -50,15 +46,8 @@ You should update. As of v1.1.13, the watcher is now hidden until the [Watcher] 
 }
 ```
 
-### Why doesn't my Check for Updates option work?
-
-As of v1.1.16, it checks just once a day. Users of NoScript might not see the notification because it loads a `latest.js` script from our Github. Greasemonkey auto-updating didn't work until v1.1.15 because it didn't point to the right URL.
-
 ### Are there any userstyles that support this fork?
-Currently the only known one is [Stilig](https://github.com/RiDeag/Stilig).
-
-### When will 4chan Style Script support this fork?
-That's not up to me. You should [request this from Ahoka](https://github.com/ahodesuka/4chan-Style-Script).
+[Stilig](https://github.com/RiDeag/Stilig) worked with seaweedchan's fork. I haven't tested it with this one.
 
 ### What emoji are there?
 <img src=https://raw.github.com/seaweedchan/4chan-x/master/src/General/img/emoji/appchan-sage.png><img src=https://raw.github.com/seaweedchan/4chan-x/master/src/General/img/emoji/SS-sage.png> - *sage*
