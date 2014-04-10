@@ -1,9 +1,3 @@
-### What's the difference between this fork and ______'s fork?
-[You can see a feature comparison here.](https://github.com/seaweedchan/4chan-x/wiki/Which-4chan-X-fork-should-I-use%3F#feature-comparison)
-### Why should I use this over the inline extension?
-Because you like it better. Many of those who use the inline extension don't want a ton of extra features, so I'm not going to try to sell my fork to them. Sorry.
-### Why don't you just contribute with Mayhem or ihavenoface and make one great userscript?
-Mayhem has both of us blocked because he thinks of us as "drama queens/attention whores/parasites." ihavenoface has me blocked over an argument on his fork. Either way, it's just not happening. Both of them use code from our fork anyway, and vice versa. Any other developers out there that want to contribute is 100% welcome to. Fork 4chan X, send some pull requests, and be active on our issue tracker, and you'll get full credit as a contributor to our fork.
 ### How do I disable the fixed header?
 Uncheck `Fixed Header`
 
