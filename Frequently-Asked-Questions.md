@@ -25,13 +25,13 @@ It means one of the following happened:
 * For technical reasons, 4chan X couldn't differentiate between a connection error and a ban: **very unlikely**.
 * The image you're trying to post has ceased to exist.
 
-### Why does 4chan X need my permission to show desktop notifications?
-You have enabled `Desktop Notifications` in your 4chan X settings, but have yet to enable it in your browser settings.  Each of `http://boards.4chan.org` and `https://boards.4chan.org` must be granted permission individually for 4chan X to show notifications there.
+### Why is 4chan X asking for permission to show desktop notifications?
+You have enabled `Desktop Notifications` in your 4chan X settings, but have yet to allow it in your browser's settings.  You must grant permission individually on `http://boards.4chan.org` and `https://boards.4chan.org` for 4chan X to show notifications there.
 
 If you allow desktop notifications, 4chan X will show notifications
 * When someone replies to you
-* When there is a posting error
-* When you are running low on cached captchas
+* When the Quick Reply encounters a posting error
+* When you are running low on cached captchas while dumping
 
 ### Why can't I move my updater and thread stats from the header?
 Disable `Updater and Stats in Header`
