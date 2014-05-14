@@ -29,9 +29,9 @@ It means one of the following happened:
 You have enabled `Desktop Notifications` in your 4chan X settings, but have yet to allow it in your browser's settings.  You must grant permission individually on `http://boards.4chan.org` and `https://boards.4chan.org` for 4chan X to show notifications there.
 
 If you allow desktop notifications, 4chan X will show notifications
-* When someone replies to you
-* When the Quick Reply encounters a posting error
-* When you are running low on cached captchas while dumping
+* when someone replies to you
+* when the Quick Reply encounters a posting error
+* when you are running low on cached captchas while dumping
 
 ### Why can't I move my updater and thread stats from the header?
 Disable `Updater and Stats in Header`
