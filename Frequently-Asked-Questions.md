@@ -1,3 +1,6 @@
+### Why does 4chan X need permission to access data from every website?
+This is used to download images from URLs when you click the paperclip icon in the Quick Reply.
+
 ### How do I disable the fixed header?
 Uncheck `Fixed Header`
 
