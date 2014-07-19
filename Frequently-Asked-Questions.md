@@ -36,6 +36,15 @@ If you allow desktop notifications, 4chan X will show notifications
 * When the Quick Reply encounters a posting error
 * When you are running low on cached captchas while dumping
 
+### Why was 4chan X blocked from loading a URL?
+This is usually caused by either another extension or a browser bug. To determine the cause, temporarily disabling all other extensions, and turn them on one by one until you find the extension responsible. If there is still a problem, try other versions of your browser or of Greasemonkey.
+
+If you are using *NoScript*, allow the domain of the URL that was blocked.
+
+*Adblock Plus*'s EasyList blocks URLs of the form `.org/adv/`, which causes errors on the /adv/ board. Disable this rule or add an exception for `4chan.org` and `4cdn.org`.
+
+Some recent versions of Chromium/Chrome (starting at 38.0.2085.0) suffer from a [bug](https://crbug.com/393686) that prevents extensions from making HTTP requests in the usual way. Until this is fixed, try an earlier / closer to stable version or a different browser.
+
 ### Why can't I move my updater and thread stats from the header?
 Disable `Updater and Stats in Header`
 
