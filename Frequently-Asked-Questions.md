@@ -37,7 +37,7 @@ If you allow desktop notifications, 4chan X will show notifications
 * When you are running low on cached captchas while dumping
 
 ### Why was 4chan X blocked from loading a URL?
-This is usually caused by either another extension. To determine the cause, temporarily disabling all other extensions, and turn them on one by one until you find the extension responsible.
+This is usually caused by either another extension. To determine the cause, temporarily disable all other extensions, and turn them on one by one until you find the extension responsible.
 
 If you are using **NoScript**, allow the domain of the URL that was blocked.
 
