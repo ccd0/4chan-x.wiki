@@ -28,7 +28,7 @@ Enable `Replace GIF`, `Replace JPG`, and `Replace PNG`. These are meant to repla
 ### What does '4chan X encountered an error while posting. Please try again.' mean?
 It means one of the following happened:
 * A connection error with sys.4chan.org happened: **very likely**, 4chan shits itself frequently so keep trying.
-* Another extension blocked 4chan X from posting: **very likely** *if* you use NoScript or Adblock Plus.  See [here](#why-was-4chan-x-blocked-from-loading-a-url).
+* Another extension blocked 4chan X from posting: **very likely** if you use NoScript or Adblock Plus.  See [here](#why-was-4chan-x-blocked-from-loading-a-url).
 * A connection error with your network happened: **unlikely**.
 * For technical reasons, 4chan X couldn't differentiate between a connection error and a ban: **very unlikely**.
 * The image you're trying to post has ceased to exist.
