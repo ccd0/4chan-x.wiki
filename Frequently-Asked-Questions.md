@@ -1,3 +1,12 @@
+### Why was 4chan X blocked from loading a URL?
+This is usually caused by either another extension. To determine the cause, temporarily disable all other extensions, and turn them on one by one until you find the extension responsible.
+
+If you are using **NoScript**, allow the domain of the URL that was blocked.
+
+**Adblock Plus**'s EasyList blocks URLs of the form `.org/adv/`, which causes errors on the /adv/ board. Disable this rule or add an exception for `4chan.org` and `4cdn.org`.
+
+In Chromium or Chromium based browsers, to check if another extensions is blocking 4chan X from loading a URL, look for the message `net::ERR_BLOCKED_BY_CLIENT` in your Javascript console.
+
 ### Why does 4chan X need permission to access data from every website?
 This is used to download images from URLs when you click the paperclip icon in the Quick Reply.
 
@@ -12,18 +21,14 @@ Uncheck `Custom Board Navigation`
 <img src=http://i.imgur.com/HWlhvOz.png>
 
 ### How do I get always-on image prefetching?
-
 Enable `Replace GIF`, `Replace JPG`, and `Replace PNG`. These are meant to replace the thumbnails with high quality versions, but they also serve as always-on image prefetching.
 
 <img src=http://i.imgur.com/0Uc3lQS.png>
 
-### Does this work on Safari?
-
-I have no idea. Buy me a Mac and I'll find out.
-
 ### What does '4chan X encountered an error while posting. Please try again.' mean?
 It means one of the following happened:
 * A connection error with sys.4chan.org happened: **very likely**, 4chan shits itself frequently so keep trying.
+* Another extension blocked 4chan X from posting: **very likely** *if* you use NoScript or Adblock Plus.  See [here](#why-was-4chan-x-blocked-from-loading-a-url).
 * A connection error with your network happened: **unlikely**.
 * For technical reasons, 4chan X couldn't differentiate between a connection error and a ban: **very unlikely**.
 * The image you're trying to post has ceased to exist.
@@ -36,20 +41,12 @@ If you allow desktop notifications, 4chan X will show notifications
 * When the Quick Reply encounters a posting error
 * When you are running low on cached captchas while dumping
 
-### Why was 4chan X blocked from loading a URL?
-This is usually caused by either another extension. To determine the cause, temporarily disable all other extensions, and turn them on one by one until you find the extension responsible.
-
-If you are using **NoScript**, allow the domain of the URL that was blocked.
-
-**Adblock Plus**'s EasyList blocks URLs of the form `.org/adv/`, which causes errors on the /adv/ board. Disable this rule or add an exception for `4chan.org` and `4cdn.org`.
-
 ### Why can't I move my updater and thread stats from the header?
 Disable `Updater and Stats in Header`
 
 <img src=http://i.imgur.com/BlkjgAq.png>
 
 ### Why can't I make the thread watcher stay at the top of the page?
-
 You should update. As of v1.1.13, the watcher is now hidden until the [Watcher] shortcut is clicked. This means it won't be following you around the page, and you can bring it up only when you want. As of v1.1.16, you can also enable the `Persistent Thread Watcher` option if you want the old behavior.
 
 ### I hate the new heart! How do I get the old watcher icon back?
