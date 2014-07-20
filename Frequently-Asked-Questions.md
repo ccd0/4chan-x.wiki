@@ -5,7 +5,7 @@ If you are using **NoScript**, allow the domain of the URL that was blocked.
 
 **Adblock Plus**'s EasyList blocks URLs of the form `.org/adv/`, which causes errors on the /adv/ board. Disable this rule or add an exception for `4chan.org` and `4cdn.org`.
 
-In Chromium or Chromium based browsers, to check if another extension is blocking 4chan X from loading a URL, look for the message `net::ERR_BLOCKED_BY_CLIENT` in your Javascript console.
+In Chromium or Chromium based browsers, to check if another extension is blocking 4chan X from loading something, look for the message `net::ERR_BLOCKED_BY_CLIENT` in your Javascript console.
 
 ### Why does 4chan X need permission to access data from every website?
 This is used to download images from URLs when you click the paperclip icon in the Quick Reply.
