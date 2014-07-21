@@ -1,3 +1,15 @@
+### Why does 4chan X need permission to access data from every website?
+This is used to download images from URLs when you click the paperclip icon in the Quick Reply.
+
+### What does '4chan X encountered an error while posting. Please try again.' mean?
+It means one of the following happened:
+* A connection error with sys.4chan.org happened. 4chan shits itself frequently so keep trying.
+* Another extension such as NoScript or Adblock Plus blocked 4chan X from posting. See [here](#why-was-4chan-x-blocked-from-loading-a-url).
+* Your browser has a bug such as [this one](https://crbug.com/393686) that prevents 4chan X from making network requests.
+* A connection error with your network happened.
+* For technical reasons, 4chan X couldn't differentiate between a connection error and a ban.
+* The image you're trying to post has ceased to exist.
+
 ### Why was 4chan X blocked from loading a URL?
 This is usually caused by either another extension. To determine the cause, temporarily disable all other extensions, and turn them on one by one until you find the extension responsible.
 
@@ -7,8 +19,13 @@ If you are using **NoScript**, allow the domain of the URL that was blocked.
 
 In Chromium or Chromium based browsers, to check if another extension is blocking 4chan X from loading something, look for the message `net::ERR_BLOCKED_BY_CLIENT` in your Javascript console.
 
-### Why does 4chan X need permission to access data from every website?
-This is used to download images from URLs when you click the paperclip icon in the Quick Reply.
+### Why is 4chan X asking for permission to show desktop notifications?
+You have enabled `Desktop Notifications` in your 4chan X settings, but have yet to allow it in your browser's settings.  You must grant permission individually on `http://boards.4chan.org` and `https://boards.4chan.org` for 4chan X to show notifications there.
+
+If you allow desktop notifications, 4chan X will show notifications
+* When someone replies to you
+* When the Quick Reply encounters a posting error
+* When you are running low on cached captchas while dumping
 
 ### How do I disable the fixed header?
 Uncheck `Fixed Header`
@@ -24,23 +41,6 @@ Uncheck `Custom Board Navigation`
 Enable `Replace GIF`, `Replace JPG`, and `Replace PNG`. These are meant to replace the thumbnails with high quality versions, but they also serve as always-on image prefetching.
 
 <img src=http://i.imgur.com/0Uc3lQS.png>
-
-### What does '4chan X encountered an error while posting. Please try again.' mean?
-It means one of the following happened:
-* A connection error with sys.4chan.org happened. 4chan shits itself frequently so keep trying.
-* Another extension such as NoScript or Adblock Plus blocked 4chan X from posting. See [here](#why-was-4chan-x-blocked-from-loading-a-url).
-* Your browser has a bug such as [this one](https://crbug.com/393686) that prevents 4chan X from making network requests.
-* A connection error with your network happened.
-* For technical reasons, 4chan X couldn't differentiate between a connection error and a ban.
-* The image you're trying to post has ceased to exist.
-
-### Why is 4chan X asking for permission to show desktop notifications?
-You have enabled `Desktop Notifications` in your 4chan X settings, but have yet to allow it in your browser's settings.  You must grant permission individually on `http://boards.4chan.org` and `https://boards.4chan.org` for 4chan X to show notifications there.
-
-If you allow desktop notifications, 4chan X will show notifications
-* When someone replies to you
-* When the Quick Reply encounters a posting error
-* When you are running low on cached captchas while dumping
 
 ### Why can't I move my updater and thread stats from the header?
 Disable `Updater and Stats in Header`
