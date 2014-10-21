@@ -6,7 +6,7 @@
    in your terminal.
 3. Make a directory for dwb userscripts.
 
-        mkdir -p ~/.config/dwb/greasemonkey
+        mkdir ~/.config/dwb/greasemonkey
 
 4. Change directory to your newly created userscripts folder.
 
