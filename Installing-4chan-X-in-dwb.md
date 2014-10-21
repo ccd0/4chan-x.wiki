@@ -21,8 +21,13 @@
 
         sed -i 's/@match/@include/g' 4chan-X.user.js
 
-8. Disable features that use the history API.
-They trigger a bug in which dwb runs another copy of the script, creating an infinite loop.
+8. There is a bug in the dwb userscript extension that causes scripts set to run at `document-start` to be reloaded when `history.replaceState` or `history.pushState` is called.  This can cause an infinite loop which hangs dwb.
+
+   Either change 4chan X to run at `document-end`:
+
+        sed -ri 's/@run-at\s+document-start/@run-at document-end/' 4chan-X.user.js
+
+   Or disable the features that call these functions:
 
         sed -ri "s/'(JSON Navigation|Normalize URL)': \[true/'\1': [false/" 4chan-X.user.js
 
