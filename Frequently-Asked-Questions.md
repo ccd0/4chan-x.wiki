@@ -5,7 +5,8 @@ This is used to download images from URLs when you click the paperclip icon in t
 It means one of the following happened:
 * A connection error with sys.4chan.org happened. 4chan shits itself frequently so keep trying.
 * Another extension such as NoScript or Adblock Plus blocked 4chan X from posting. See [here](#why-was-4chan-x-blocked-from-loading-a-url).
-* Your browser has a bug such as [this one](https://crbug.com/393686) that prevents 4chan X from making network requests.
+* Avast Web Shield blocked you from uploading an image.
+* Your browser has a bug that prevents 4chan X from making network requests.
 * A connection error with your network happened.
 * For technical reasons, 4chan X couldn't differentiate between a connection error and a ban.
 * The image you're trying to post has ceased to exist.
