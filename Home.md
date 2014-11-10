@@ -1,3 +1,5 @@
+[[Frequently Asked Questions]]
+
 [[Styling Guide]]
 
-[[Frequently Asked Questions]]    
+[[Installing 4chan X in dwb]]
