@@ -8,7 +8,7 @@ It means one of the following happened:
 * You are using Avast Web Shield, which is known to interfere with image posting.
 * A connection error with your network happened.
 * The image you're trying to post has ceased to exist.
-* **Less likely**: You may have been banned. For technical reasons, 4chan X can't differentiate between a ban and a connection error. Use the link provided to check your [ban status](https://4chan.org/banned).
+* **Less likely**: You may have been banned. For technical reasons, 4chan X can't always differentiate between a ban and a connection error. Use the link provided to check your [ban status](https://4chan.org/banned).
 * There may be a bug in your browser, Greasemonkey, or 4chan X. Please check that the problem isn't one of the previous issues, and [report it](https://github.com/ccd0/4chan-x/issues). Include the version numbers of your browser, Greasemonkey (if applicable), and 4chan X, and any details necessary to replicate the bug.
 
 ### Why was 4chan X blocked from loading a URL?
