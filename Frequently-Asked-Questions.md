@@ -4,7 +4,7 @@ This is used to download images from URLs when you click the paperclip icon in t
 ### What does '4chan X encountered an error while posting. Please try again.' mean?
 It means one of the following happened:
 * **Most likely**: A connection error with sys.4chan.org happened. 4chan shits itself frequently, so keep trying.
-* Another extension, such as NoScript or Adblock Plus, blocked 4chan X from posting. See [here](#why-was-4chan-x-blocked-from-loading-a-url) for details.
+* Another extension, such as NoScript or Adblock Plus, blocked 4chan X from posting. See [below](#why-was-4chan-x-blocked-from-loading-a-url) for details.
 * You are using Avast Web Shield, which is known to interfere with image posting.
 * A connection error with your network happened.
 * The image you're trying to post has ceased to exist.
