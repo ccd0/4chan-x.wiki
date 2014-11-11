@@ -3,13 +3,13 @@ This is used to download images from URLs when you click the paperclip icon in t
 
 ### What does '4chan X encountered an error while posting. Please try again.' mean?
 It means one of the following happened:
-* A connection error with sys.4chan.org happened. 4chan shits itself frequently so keep trying.
-* Another extension such as NoScript or Adblock Plus blocked 4chan X from posting. See [here](#why-was-4chan-x-blocked-from-loading-a-url).
-* Avast Web Shield blocked you from uploading an image.
-* Your browser has a bug that prevents 4chan X from making network requests.
+* **Most likely**: A connection error with sys.4chan.org happened. 4chan shits itself frequently, so keep trying.
+* Another extension, such as NoScript or Adblock Plus, blocked 4chan X from posting. See [here](#why-was-4chan-x-blocked-from-loading-a-url) for details.
+* You are using Avast Web Shield, which is known to interfere with image posting.
 * A connection error with your network happened.
-* For technical reasons, 4chan X couldn't differentiate between a connection error and a ban.
 * The image you're trying to post has ceased to exist.
+* **Less likely**: You may have been banned. For technical reasons, 4chan X can't differentiate between a ban and a connection error. Use the link provided to check your ban status.
+* There may be a bug in your browser, Greasemonkey, or 4chan X. Please check that the problem isn't one of the previous issues, and [report it](https://github.com/ccd0/4chan-x/issues). Include the version numbers of your browser, Greasemonkey (if applicable), and 4chan X, and any details necessary to replicate the bug.
 
 ### Why was 4chan X blocked from loading a URL?
 This is usually caused by either another extension. To determine the cause, temporarily disable all other extensions, and turn them on one by one until you find the extension responsible.
