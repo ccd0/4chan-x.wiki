@@ -62,5 +62,7 @@ You should update. As of v1.1.13, the watcher is now hidden until the [Watcher] 
 }
 ```
 
-### Are there any userstyles that support this fork?
-[Stilig](https://github.com/RiDeag/Stilig) worked with seaweedchan's fork. I haven't tested it with this one.
+### What userstyles or style scripts that support this fork?
+The ones I'm aware of are:
+- [OneeChan](https://github.com/Nebukazar/OneeChan) (style script)
+- [Stilig](https://github.com/RiDeag/Stilig) (userstyle)
