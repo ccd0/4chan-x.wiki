@@ -58,7 +58,7 @@ You should update. As of v1.1.13, the watcher is now hidden until the [Watcher] 
     opacity: 1 !important;
 }
 .watch-thread-link.watched { 
-    background-image: url('http://static.4chan.org/image/favicon-ws.ico') !important;
+    background-image: url('//static.4chan.org/image/favicon-ws.ico') !important;
 }
 ```
 
