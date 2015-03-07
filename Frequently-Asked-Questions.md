@@ -26,7 +26,6 @@ You have enabled `Desktop Notifications` in your 4chan X settings, but have yet 
 If you allow desktop notifications, 4chan X will show notifications
 * When someone replies to you
 * When the Quick Reply encounters a posting error
-* When you are running low on cached captchas while dumping
 
 ### How do I disable the fixed header?
 Uncheck `Fixed Header`
