@@ -21,11 +21,13 @@ If you are using **NoScript**, allow the domain of the URL that was blocked.
 In Chromium or Chromium based browsers, to check if another extension is blocking 4chan X from loading something, look for the message `net::ERR_BLOCKED_BY_CLIENT` in your Javascript console.
 
 ### Why is 4chan X asking for permission to show desktop notifications?
-You have enabled `Desktop Notifications` in your 4chan X settings, but have yet to allow it in your browser's settings.  You must grant permission individually on `http://boards.4chan.org` and `https://boards.4chan.org` for 4chan X to show notifications there.
+`Desktop Notifications` is enabled in your 4chan X settings, but you have yet to allow it in your browser's settings.  You must grant permission individually on `http://boards.4chan.org` and `https://boards.4chan.org` for 4chan X to show notifications there.
 
 If you allow desktop notifications, 4chan X will show notifications
 * When someone replies to you
-* When the Quick Reply encounters a posting error
+* When the Quick Reply encounters a posting error in another tab/window
+
+If you don't want desktop notifications, select `Disable` in the popup or turn off `Desktop Notifications` in your settings.
 
 ### How do I disable the fixed header?
 Uncheck `Fixed Header`
