@@ -43,14 +43,16 @@ Fired by 4chan X on the document when the thread is updated or dies.
 
 The following fields are passed via the `detail` object when the thread is updated:
 
-field     | description
-----------|------------
-404       | `false`
-threadID  | Full ID of the thread.
-newPosts  | Array of full IDs of new posts.
-postCount | Number of posts in the thread, including the OP, as an integer.
-fileCount | Number of posts with images or other attached files in the thread, including the OP, as an integer.
-ipCount   | Number of unique IP addresses that have posted to the thread, as an integer.
+field        | description
+-------------|------------
+404          | `false`
+threadID     | Full ID of the thread.
+newPosts     | Array of full IDs of new posts.
+deletedPosts | Array of full IDs of posts deleted in this update.
+deletedFiles | Array of full IDs of posts with their files deleted in this update.
+postCount    | Number of posts in the thread, including the OP, as an integer.
+fileCount    | Number of posts with images or other attached files in the thread, including the OP, as an integer.
+ipCount      | Number of unique IP addresses that have posted to the thread, as an integer.
 
 The following fields are passed via the `detail` object when the thread dies, either by being deleted or being closed and archived:
 
