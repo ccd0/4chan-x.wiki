@@ -27,6 +27,20 @@ lifetime | (Optional) Time for the notification to be displayed, in seconds. If 
 ### QRDialogCreation
 Fired by 4chan X on the Quick Reply when it is inserted into the document. Note that the Quick Reply is hidden when it is closed rather than removed from the document. This event is also fired by loadletter's fork.
 
+### QRGetFile
+Fire this event on the document to request a `QRFile` event containing the currently selected file in the Quick Reply.
+
+### QRFile
+Fired by 4chan X on the document in response to a `QRGetFile` event. The `detail` is the currently selected file in the Quick Reply as a `File` or `Blob`, or `undefined` if no file is selected.
+
+### QRSetFile
+Fire this event on the document to set the currently selected file in the Quick Reply. Pass an object with the following fields as the `detail`:
+
+field | description
+------|------------
+file  | A `File` or `Blob` object containing the file to be submitted.
+name  | The name of the file.
+
 ### QRPostSuccessful
 Fired by 4chan X on the document when a post is made through the Quick Reply. Contains an object with the following fields as the `detail`:
 
