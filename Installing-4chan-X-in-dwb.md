@@ -32,3 +32,4 @@
         sed -ri "s/'(JSON Navigation|Normalize URL)': \[true/'\1': [false/" 4chan-X.user.js
 
 9. Start dwb.
+10. It is recommended to turn on the `Use Recaptcha v1` option since either Recaptcha v2 or 4chan X's interaction with it can cause crashes in dwb.
