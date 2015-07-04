@@ -63,6 +63,7 @@ You'll also probably notice that the header is given the class `.dialog`. This c
 - Links in either board list that match the current board are given the class `.current`.
 - Full board list will have a link `.hide-board-list-button` that looks like [-], clicking this shows the custom board list. In the Custom board list, `toggle-all` in Custom Board Navigation becomes a [+] `.show-board-list-button` link that will show the Full board list, as well.
 - You should try to only style `#board-list`, that way styling stays the same depending on the list the user chooses to show.
+- The brackets around shortcuts when `Shortcut Icons` is disabled, as well as other brackets added around links by 4chan X, are added as `.brackets-wrap::before` and `.brackets-wrap::after` for easy removal in userstyles.
 
 ### Shortcuts
 - This consists of many `.shortcut` elements and is set to `float: right;`
