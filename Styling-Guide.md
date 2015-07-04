@@ -47,6 +47,7 @@ Example:
 - `centered-links` - Added if Centered Links is enabled to change the board list justification
 - `top-header` - Added if Bottom Header is disabled, and thus the header is at the top of the page.
 - `bottom-header` - Added if Bottom Header is enabled, and thus the header is at the bottom of the page.
+- `shortcut-icons` - Added if Shortcut Icons is enabled, and thus the header uses icons from Font Awesome for the shortcuts.
 
 <img src="http://i.imgur.com/PL7ulot.png">
 
