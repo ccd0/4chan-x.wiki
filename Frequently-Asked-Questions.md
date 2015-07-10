@@ -56,8 +56,3 @@ You should update. As of v1.1.13, the watcher is now hidden until the [Watcher] 
     background-image: url('//static.4chan.org/image/favicon-ws.ico') !important;
 }
 ```
-
-### What userstyles or style scripts that support this fork?
-The ones I'm aware of are:
-- [OneeChan](https://github.com/Nebukazar/OneeChan) (style script)
-- [Stilig](https://github.com/RiDeag/Stilig) (userstyle)
