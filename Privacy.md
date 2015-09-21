@@ -1,3 +1,7 @@
+# 4chan X Privacy Documentation
+
+This page attempts to document what data 4chan X stores, and the  sites other than 4chan that it communicates with.  I'll try to keep it complete, but as explained in the [license](https://github.com/ccd0/4chan-x/blob/master/LICENSE), 4chan X is provided as is, with no warranties.  Everyone is encouraged to review the source code to make sure it's not doing anything unwanted, either by malice or incompetence.  If you find anything missing from this page, please [report it](https://gitreports.com/issue/ccd0/4chan-x).
+
 ## Data stored by 4chan X
 
 4chan X stores the following data on your computer:
