@@ -34,6 +34,8 @@ In addition to what 4chan X sends to these sites, depending on your browser priv
 
 - If `Disable Autoplaying Sounds` (on by default) is on, 4chan X will rewrite the URLs of Youtube videos that have been embedded in the page by 4chan mods or admins to keep them from autoplaying.
 
+- If you click the link button in the Quick Reply, 4chan X will open a dialog allowing you to enter a URL from which it will download the file to be posted.  4chan X will also open this dialog in some cases when pasting an image from another site in Firefox; if this happens, the URL to fetch the image from will be pre-filled.
+
 - If captchas are enabled on a board and you're not using a 4chan Pass, 4chan X will connect with Google to obtain and validate captchas.  4chan's API key for Recaptcha is sent as part of these requests.  If you don't have Javascript from Google blocked, Google will run its own Javascript as part of the captcha and may collect other information, the extent of which is unknown to me since the code is obfuscated.  For more info, you will have to consult Google's [privacy policy](https://www.google.com/intl/en/policies/privacy/).  4chan X is not a content blocker, and choosing `Force Noscript Captcha` does not stop Google's Javascript from running; it merely makes 4chan X's Quick Reply work if you have blocked that Javascript with another extension.
 
 - This should go without saying, but following any links added by 4chan X will cause your browser to request that page from the site.  For links that come from linkifying URLs in posts, 4chan X adds the `rel="noreferrer"` attribute to prevent referrers from being sent when you click them, but some browsers, particularly old versions, may not support this directive.
