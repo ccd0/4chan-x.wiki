@@ -42,6 +42,6 @@ Other than 4chan itself, 4chan X communicates with these sites:
 
 - This should go without saying, but following any links added by 4chan X will cause your browser to request that page from the site.  For links that come from linkifying URLs in posts, 4chan X adds the `rel="noreferrer"` attribute to prevent referrers from being sent when you click them, but some browsers, particularly old versions, may not support this directive.
 
-- As explained [above](#does-4chan-x-collect-any data about my browsing), if you use a browser sync service such as Google Chrome's, your 4chan X settings and data will be stored in the cloud in addition to on your local machine.
+- As explained [above](#does-4chan-x-collect-any-data-about-my-browsing), if you use a browser sync service such as Google Chrome's, your 4chan X settings and data will be stored in the cloud in addition to on your local machine.
 
 - Your browser or user script manager will periodically check for and install new versions of 4chan X, unless you have disabled automatic updates or your browser / user script manager does not support them.  Updates will be checked for at either from [www.4chan-x.net](https://www.4chan-x.net/) or the Chrome store, depending on how you installed 4chan X.  If you installed 4chan X from a third-party mirror, your browser may check that mirror.
