@@ -61,7 +61,21 @@ You should update. As of v1.1.13, the watcher is now hidden until the [Watcher] 
 
 Everyone is encouraged to review the source code of 4chan X to make sure it's not doing anything unwanted, either by malice or incompetence.  If you find anything amiss, please [report it](https://gitreports.com/issue/ccd0/4chan-x).
 
-### Does 4chan X collect any data about my browsing?
+### Does 4chan X collect user data?
+
+4chan X doesn't spy on you or sell information to third parties.  The only ways that information is sent to me as a result of you using 4chan X are:
+
+- You visiting the 4chan X website.
+- Your browser / user script manager checking for updates to 4chan X.
+- Aggregated usage statistics from Youtube's video title API.
+
+In an earlier version of 4chan X not maintained by me, error reports were automatically sent back to the maintainer, but this was discontinued in November 2013.  This version of 4chan X has an error reporting feature, but it is done manually by clicking a `Report` link, and you can edit the information sent.
+
+The ancient copypasta about 4chan X being a botnet was always a troll, as you can verify by [compiling 4chan X yourself](https://github.com/ccd0/4chan-x/blob/master/CONTRIBUTING.md#development--contribution).
+
+If you're concerned about data stored on your own computer or sent to third-party websites as a result of the operation of 4chan X's features, read the sections below.
+
+### What data does 4chan X store about my 4chan browsing?
 
 Below is a list of the data stored by 4chan X.  All of this is kept on your own computer, unless you're using a browser sync service, in which case it may also be stored there.  In particular, if you use the Chrome extension version and you are signed into Chrome, this data will also be sent to Google to be synced across your devices.  As of this writing, Greasemonkey does not sync script data by default, and although the feature can be enabled by a hidden preference, it is not recommended as it is buggy and unsupported.  For other browsers and user script engines, consult the documentation.
 
