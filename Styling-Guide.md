@@ -111,6 +111,8 @@ Note: When the QR is closed with the close button, it is not removed from the DO
 - `.autohide` if the auto-hide checkbox is checked.
 - `.dump` if the dump list is open.
 - `.reply-to-thread` if you're replying to a thread rather than starting a new one.
+- `.sjis-preview` if Mona font (for SJIS art) is turned on in the QR comment.
+- `.tex-preview` if the `[math]` and `[eqn]` tags are being previewed with the TeX Preview button.
 
 The QR is made up of a few different things.
 - The top bar is the `.move`. It lets the user drag around the QR. 
