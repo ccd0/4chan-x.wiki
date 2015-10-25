@@ -116,7 +116,7 @@ Note: When the QR is closed with the close button, it is not removed from the DO
 
 The QR is made up of a few different things.
 - The top bar is the `.move`. It lets the user drag around the QR. 
-- The `form` contains everything else. `.persona` contains the `#dump-button` to open up the multiple reply dialog, as well as the `.field` inputs for name, email, and subject. 
+- The `form` contains everything else. `.persona` contains the `#sjis-toggle` and `#tex-preview-button` buttons to preview `[sjis]`, `[math]`, and `[eqn]` tags on boards that have them, as well as the `.field` inputs for name, email, and subject. 
 - `#qr-filename-container` does have a close button. You need to enter a file into it to get it to show.
 
 ## <a name="settings"/> Settings
