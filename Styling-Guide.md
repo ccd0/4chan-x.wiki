@@ -94,6 +94,12 @@ See [Notifications](#notifications).
 
 ## <a name="quick-reply"/> Quick Reply
 
+For the current HTML of the Quick Reply, see:
+
+https://github.com/ccd0/4chan-x/blob/master/src/General/html/Features/QuickReply.html
+
+The images below are somewhat out of date.
+
 <img src=http://i.imgur.com/GT0Y5N3.png>
 
 <img src=http://i.imgur.com/VLMk2eQ.png>
