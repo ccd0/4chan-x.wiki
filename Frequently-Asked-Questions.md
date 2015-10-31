@@ -15,7 +15,10 @@ This is usually caused by either another extension. To determine the cause, temp
 
 If you are using **NoScript**, allow the domain of the URL that was blocked.
 
-**Adblock Plus**'s EasyList blocks URLs of the form `.org/adv/`, which causes errors on the /adv/ board. Disable this rule or add an exception for `4chan.org` and `4cdn.org`.
+The EasyList filter list, used by **Adblock Plus** and many compatible ad blockers, blocks URLs of the form `.org/adv/`, which causes errors on the /adv/ board. You'll need to add an exception to this rule for `4chan.org` and `4cdn.org`:
+
+    @@||4chan.org/adv/
+    @@||4cdn.org/adv/
 
 In Chromium or Chromium based browsers, to check if another extension is blocking 4chan X from loading something, look for the message `net::ERR_BLOCKED_BY_CLIENT` in your Javascript console.
 
