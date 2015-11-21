@@ -31,6 +31,9 @@ If you allow desktop notifications, 4chan X will show notifications
 
 If you don't want desktop notifications, select `Disable` in the popup or turn off `Desktop Notifications` in your settings.
 
+### Why is 4chan X showing posts that were just made as being from "X hours ago"?
+This is generally caused by your computer's time zone being set wrong.
+
 ### How do I disable the fixed header?
 Uncheck `Fixed Header`
 
