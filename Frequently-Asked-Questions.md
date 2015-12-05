@@ -89,7 +89,7 @@ Below is a list of the data stored by 4chan X.  All of this is kept on your own 
 - The list of threads you are watching, along with all the information about those threads that's displayed in the thread watcher.
 - A list of hidden posts, kept until the threads are deleted.
 - A list of your posts, also kept until the threads are deleted. To keep your posts from being added to this list, uncheck `Mark Quotes of You` in your settings.
-- Your position (last read post) in each thread you have opened.
+- Your position (last read post) in each thread you have opened. To stop this from being recorded, uncheck `Remember Last Read Post` in your settings.
 - The timestamp of any hidden announcement.
 - The name and tripcode, if any, you last chose in the Quick Reply.
 - Captchas that you have cached.
