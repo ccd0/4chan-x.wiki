@@ -88,7 +88,7 @@ Below is a list of the data stored by 4chan X.  All of this is kept on your own 
 - Your settings.  Most of 4chan X's settings can be found in the settings dialog, but some are located in the menus in the header, thread watcher, and gallery.  Additionally, the index settings are at the top of the index, custom cooldown, if enabled, can be toggled in the Quick Reply, and custom board titles can be set by control+clicking on them.
 - The list of threads you are watching, along with all the information about those threads that's displayed in the thread watcher.
 - A list of hidden posts, kept until the threads are deleted.
-- A list of your posts, also kept until the threads are deleted. To keep your posts from being added to this list, uncheck `Mark Quotes of You` in your settings.
+- A list of your posts, also kept until the threads are deleted. To keep your posts from being added to this list, uncheck `Mark Quotes of You` (or in v1.11.21.3+, `Remember Your Posts`) in your settings.
 - Your position (last read post) in each thread you have opened. To stop this from being recorded, uncheck `Remember Last Read Post` in your settings.
 - The timestamp of any hidden announcement.
 - The name and tripcode, if any, you last chose in the Quick Reply.
