@@ -15,12 +15,9 @@ This is usually caused by either another extension. To determine the cause, temp
 
 If you are using **NoScript**, allow the domain of the URL that was blocked.
 
-The EasyList filter list, used by **Adblock Plus** and many compatible ad blockers, blocks URLs of the form `.org/adv/`, which causes errors on the /adv/ board. You'll need to add an exception to this rule for `4chan.org` and `4cdn.org`:
+If you are using an **ad blocker**, you may need to add an exception rule for the URL that was blocked.
 
-    @@||4chan.org/adv/
-    @@||4cdn.org/adv/
-
-In Chromium or Chromium based browsers, to check if another extension is blocking 4chan X from loading something, look for the message `net::ERR_BLOCKED_BY_CLIENT` in your Javascript console.
+In Chromium based browsers, to check if another extension is blocking 4chan X from loading something, look for the message `net::ERR_BLOCKED_BY_CLIENT` in your Javascript console.
 
 ### Why is 4chan X asking for permission to show desktop notifications?
 `Desktop Notifications` is enabled in your 4chan X settings, but you have yet to allow it in your browser's settings.  You must grant permission individually on `http://boards.4chan.org` and `https://boards.4chan.org` for 4chan X to show notifications there.
