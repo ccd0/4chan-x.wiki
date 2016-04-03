@@ -92,6 +92,7 @@ Below is a list of the data stored by 4chan X.  All of this is kept on your own 
 - Captchas that you have cached.
 - The times of recent posts you have made, from which the cooldown has yet to expire.
 - The position and size of various dialogs.
+- Autodetected browser properties, such as autohiding scroll bars.
 - The last version of 4chan X run.
 
 4chan X does *not* currently recognize private browsing or incognito mode.  If you use 4chan X in private browsing or incognito mode, you will have to clear the history and other information it stores manually.
