@@ -1,12 +1,12 @@
 ### Why does 4chan X need permission to access data from every website?
 This is used to download images from URLs when you click the paperclip icon in the Quick Reply.
 
-### <a name="connection-errors"><a name="what-does-4chan-x-encountered-an-error-while-posting-please-try-again-mean">What does '4chan X encountered an error while posting.' mean?
-It means that either 4chan X was not able to post, or it did not receive a response from 4chan after posting. Possible reasons for this include:
+### <a name="connection-errors"><a name="what-does-4chan-x-encountered-an-error-while-posting-please-try-again-mean">Why did 4chan X have a connection error while posting?
+Either 4chan X was not able to post, or it did not receive a response from 4chan after posting. Possible reasons for this include:
 * **Most likely**: A connection error with sys.4chan.org happened. 4chan shits itself frequently. You should update the thread to check if your post got through before retrying, as sometimes 4chan will accept the post but fail to send a confirmation message.
 * A connection error with your network happened.
 * Another extension, such as NoScript or Adblock Plus, blocked 4chan X from posting. See [below](#why-was-4chan-x-blocked-from-loading-a-url) for details.
-* You are using Avast Web Shield, which is known to interfere with image posting.
+* The web filter component of your antivirus is malfunctioning.
 * The file you're trying to post has been deleted or otherwise ceased to exist.
 * **Less likely**: Your IP may have been banned. For technical reasons, 4chan X can't always differentiate between a ban and a connection error. You can check your ban status at https://4chan.org/banned.
 
