@@ -79,6 +79,9 @@ A "full ID" means a string containing the board name and thread/post number sepa
 
 When a thread is closed and archived, an update event (`detail[404] === false`) is first fired containing any new posts, followed by a thread death event (`detail[404] === true`).
 
+### PostsInserted
+Fired by 4chan X on the document after inserting posts or clones of posts anywhere in the document.
+
 ## Examples of Use
 
 ### Listening for events from 4chan X
