@@ -103,7 +103,7 @@ Below is a list of the data stored by 4chan X.  All of this is kept on your own 
 
 Other than 4chan itself, 4chan X communicates with these sites:
 
-- 4chan X periodically checks the sites it is configured to get archive list updates from (by default https://4chan-x.just-believe.in/json/archives.json). You can turn this off by unchecking `Auto-update` in the `Archives` section of the `Advanced` settings page.
+- 4chan X periodically checks the sites it is configured to get archive list updates from (by default https://mayhemydg.github.io/archives.json/archives.json). You can turn this off by unchecking `Auto-update` in the `Archives` section of the `Advanced` settings page.
 
 - 4chan X automatically redirects links to dead threads to various archives, listed [here](https://github.com/ccd0/4chan-x/blob/master/src/Archive/archives.json).  4chan X also replaces dead links with links to archive sites, and fetches deleted posts and images from archive sites.  On boards archived by [fgts.jp](https://fgts.jp/), when you report a post for illegal content, 4chan X will also load a report form page from [fgts.jp](https://fgts.jp/) so you can report it to them as well.  You can turn these features off by disabling the `404 Redirect`, `Archive Report`, and `Resurrect Quotes` settings.
 
