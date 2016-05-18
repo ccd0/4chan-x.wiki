@@ -15,7 +15,7 @@ Either 4chan X was not able to post, or it did not receive a response from 4chan
 * The web filter component of your antivirus is malfunctioning.
 * The file you're trying to post has been deleted or otherwise ceased to exist.
 
-### <a name="blocked-urls"><a name="#why-was-4chan-x-blocked-from-loading-a-url">How do I fix other extensions blocking URLs 4chan X needs to access?
+### <a name="blocked-urls"><a name="why-was-4chan-x-blocked-from-loading-a-url">How do I fix other extensions blocking URLs 4chan X needs to access?
 If you don't know the URL that's being blocked, try bringing up the developer tools (usually with F12), navigating to the console, and looking for an error or errors starting with `4chan X failed to load:` and/or (in Chromium based browsers) `Failed to load resource: net::ERR_BLOCKED_BY_CLIENT`.
 
 If you are using **NoScript**, allow the domain of the URL that was blocked.
