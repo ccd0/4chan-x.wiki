@@ -1,23 +1,28 @@
 ### Why does 4chan X need permission to access data from every website?
 This is used to download images from URLs when you click the paperclip icon in the Quick Reply.
 
+### <a name="connection-errors-index">Why am I getting a connection error message and a blank index page?
+This happens when 4chan X can't load the catalog JSON (`a.4cdn.org/BOARD/catalog.json`) for the board. Possible reasons:
+* A connection error with your network happened. Try reloading the page.
+* A temporary problem on 4chan's end. You may be able to get 4chan X to work by disabling the `JSON Index` option.
+* Another extension, such as NoScript or your ad blocker, blocked 4chan X from loading the catalog JSON. See [below](#blocked-urls) for details.
+* The web filter component of your antivirus is malfunctioning.
+
 ### <a name="connection-errors"><a name="what-does-4chan-x-encountered-an-error-while-posting-please-try-again-mean">Why did 4chan X have a connection error while posting?
-Either 4chan X was not able to post, or it did not receive a response from 4chan after posting. Possible reasons for this include:
-* **Most likely**: A connection error with sys.4chan.org happened. 4chan shits itself frequently. You should update the thread to check if your post got through before retrying, as sometimes 4chan will accept the post but fail to send a confirmation message.
-* A connection error with your network happened.
-* Another extension, such as NoScript or Adblock Plus, blocked 4chan X from posting. See [below](#why-was-4chan-x-blocked-from-loading-a-url) for details.
+Either 4chan X was not able to post, or it did not receive a response from 4chan after posting. Possible reasons:
+* A connection error with `sys.4chan.org` or with your network happened. You should update the thread to check if your post got through before retrying, as sometimes 4chan will accept the post but fail to send a confirmation message.
+* Another extension, such as NoScript or your ad blocker, blocked 4chan X from posting. See [below](#blocked-urls) for details. The relevant URL is `https://sys.4chan.org/BOARD/post`.
 * The web filter component of your antivirus is malfunctioning.
 * The file you're trying to post has been deleted or otherwise ceased to exist.
-* **Less likely**: Your IP may have been banned. For technical reasons, 4chan X can't always differentiate between a ban and a connection error. You can check your ban status at https://4chan.org/banned.
 
-### Why was 4chan X blocked from loading a URL?
-This is usually caused by either another extension. To determine the cause, temporarily disable all other extensions, and turn them on one by one until you find the extension responsible.
+### <a name="blocked-urls"><a name="#why-was-4chan-x-blocked-from-loading-a-url">How do I fix other extensions blocking URLs 4chan X needs to access?
+If you don't know the URL that's being blocked, try bringing up the developer tools (usually with F12), navigating to the console, and looking for an error or errors starting with `4chan X failed to load:` and/or (in Chromium based browsers) `Failed to load resource: net::ERR_BLOCKED_BY_CLIENT`.
 
 If you are using **NoScript**, allow the domain of the URL that was blocked.
 
 If you are using an **ad blocker**, you may need to add an exception rule for the URL that was blocked.
 
-In Chromium based browsers, to check if another extension is blocking 4chan X from loading something, look for the message `net::ERR_BLOCKED_BY_CLIENT` in your Javascript console.
+If you don't know the extension causing the problem, temporarily disable all other extensions, and turn them on one by one until you find the extension responsible.
 
 ### Why is 4chan X asking for permission to show desktop notifications?
 `Desktop Notifications` is enabled in your 4chan X settings, but you have yet to allow it in your browser's settings.  You must grant permission individually on `http://boards.4chan.org` and `https://boards.4chan.org` for 4chan X to show notifications there.
