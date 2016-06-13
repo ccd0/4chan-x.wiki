@@ -8,14 +8,14 @@ This happens when 4chan X can't load the catalog JSON (`a.4cdn.org/BOARD/catalog
 * Another extension, such as NoScript or your ad blocker, blocked 4chan X from loading the catalog JSON. See [below](#blocked-urls) for details.
 * The web filter component of your antivirus is malfunctioning.
 
-In some rare cases, turning off the `Show Upload Progress` option may help with connection errors.
-
 ### <a name="connection-errors"><a name="what-does-4chan-x-encountered-an-error-while-posting-please-try-again-mean">Why did 4chan X have a connection error while posting?
 Either 4chan X was not able to post, or it did not receive a response from 4chan after posting. Possible reasons:
 * A connection error with `sys.4chan.org` or with your network happened. You should update the thread to check if your post got through before retrying, as sometimes 4chan will accept the post but fail to send a confirmation message.
 * Another extension, such as NoScript or your ad blocker, blocked 4chan X from posting. See [below](#blocked-urls) for details. The relevant URL is `https://sys.4chan.org/BOARD/post`.
 * The web filter component of your antivirus is malfunctioning.
 * The file you're trying to post has been deleted or otherwise ceased to exist.
+
+In some rare cases, turning off the `Show Upload Progress` option may help with connection errors.
 
 ### <a name="blocked-urls"><a name="why-was-4chan-x-blocked-from-loading-a-url">How do I fix other extensions blocking URLs 4chan X needs to access?
 If you don't know the URL that's being blocked, try bringing up the developer tools (usually with F12), navigating to the console, and looking for an error or errors starting with `4chan X failed to load:`. In Chromium-based browsers, you can also look for `Failed to load resource: net::ERR_BLOCKED_BY_CLIENT`, but not all such errors will be related to 4chan X.
