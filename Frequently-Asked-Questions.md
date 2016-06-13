@@ -8,6 +8,8 @@ This happens when 4chan X can't load the catalog JSON (`a.4cdn.org/BOARD/catalog
 * Another extension, such as NoScript or your ad blocker, blocked 4chan X from loading the catalog JSON. See [below](#blocked-urls) for details.
 * The web filter component of your antivirus is malfunctioning.
 
+In some rare cases, turning off the `Show Upload Progress` option may help with connection errors.
+
 ### <a name="connection-errors"><a name="what-does-4chan-x-encountered-an-error-while-posting-please-try-again-mean">Why did 4chan X have a connection error while posting?
 Either 4chan X was not able to post, or it did not receive a response from 4chan after posting. Possible reasons:
 * A connection error with `sys.4chan.org` or with your network happened. You should update the thread to check if your post got through before retrying, as sometimes 4chan will accept the post but fail to send a confirmation message.
