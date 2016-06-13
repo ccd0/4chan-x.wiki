@@ -15,7 +15,7 @@ Either 4chan X was not able to post, or it did not receive a response from 4chan
 * The web filter component of your antivirus is malfunctioning.
 * The file you're trying to post has been deleted or otherwise ceased to exist.
 
-In some rare cases, turning off the `Show Upload Progress` option may help with connection errors.
+In some cases, turning off the `Show Upload Progress` option may help with connection errors. **If you are in Russia and have been having connection errors recently, try this.**
 
 ### <a name="blocked-urls"><a name="why-was-4chan-x-blocked-from-loading-a-url">How do I fix other extensions blocking URLs 4chan X needs to access?
 If you don't know the URL that's being blocked, try bringing up the developer tools (usually with F12), navigating to the console, and looking for an error or errors starting with `4chan X failed to load:`. In Chromium-based browsers, you can also look for `Failed to load resource: net::ERR_BLOCKED_BY_CLIENT`, but not all such errors will be related to 4chan X.
