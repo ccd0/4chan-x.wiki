@@ -1,6 +1,3 @@
-### Why does 4chan X need permission to access data from every website?
-This is used to download images from URLs when you click the paperclip icon in the Quick Reply.
-
 ### <a name="connection-errors-index">Why am I getting a connection error message and a blank index page?
 This happens when 4chan X can't load the catalog JSON (`a.4cdn.org/BOARD/catalog.json`) for the board. Possible reasons:
 * A connection error with your network happened. Try reloading the page.
