@@ -1,3 +1,6 @@
+### I uninstalled 4chan X and now Quick Reply, inline expansion, quote previewing, and other features don't work. How do I fix it?
+4chan X disables the native extension, so if you uninstall 4chan X, and you want to use the functionality of the native extension, you'll need to re-enable it. To do this, click the [Settings] link in the top right corner, uncheck "Disable the native extension" in the panel that appears, and click the "Save Settings" button.
+
 ### <a name="connection-errors-index">Why am I getting a connection error message and a blank index page?
 This happens when 4chan X can't load the catalog JSON (`a.4cdn.org/BOARD/catalog.json`) for the board. Possible reasons:
 * A connection error with your network happened. Try reloading the page.
