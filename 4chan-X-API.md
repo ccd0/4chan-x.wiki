@@ -6,6 +6,9 @@
 ### 4chanXInitFinished
 Fired by 4chan X on the document after it has finished its initial processing of all posts and threads in the original page.
 
+### PostsInserted
+Fired by 4chan X on the document after inserting one or more posts into the document. Note that this may be fired multiple times on the same post, and may be fired before the page finished loading and before `4chanXInitFinished`.
+
 ### IndexRefresh
 Fired by 4chan X on the document after building or refreshing the JSON-based index.
 
