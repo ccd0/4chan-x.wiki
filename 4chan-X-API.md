@@ -7,7 +7,7 @@
 Fired by 4chan X on the document after it has finished its initial processing of all posts and threads in the original page.
 
 ### PostsInserted
-Fired by 4chan X on the document after inserting one or more posts into the document. Note that this may be fired multiple times on the same post, and may be fired before the page finished loading and before `4chanXInitFinished`.
+Fired by 4chan X on the document after inserting one or more posts or clones of posts into the document. Note that this may be fired multiple times on the same post, and may be fired before the page finished loading and before `4chanXInitFinished`.
 
 ### IndexRefresh
 Fired by 4chan X on the document after building or refreshing the JSON-based index.
@@ -81,9 +81,6 @@ threadID  | Full ID of the thread.
 A "full ID" means a string containing the board name and thread/post number separated by a period. For example, `'g.39894014'` would the the full ID of the thread https://boards.4chan.org/g/thread/39894014.
 
 When a thread is closed and archived, an update event (`detail[404] === false`) is first fired containing any new posts, followed by a thread death event (`detail[404] === true`).
-
-### PostsInserted
-Fired by 4chan X on the document after inserting posts or clones of posts anywhere in the document.
 
 ## Examples of Use
 
