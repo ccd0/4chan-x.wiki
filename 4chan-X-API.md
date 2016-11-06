@@ -10,7 +10,7 @@ Fired by 4chan X on the document after it has finished its initial processing of
 Fired by 4chan X on the document after inserting one or more posts or clones of posts into the document. Note that this may be fired multiple times on the same post, and may be fired before the page finished loading and before `4chanXInitFinished`.
 
 ### IndexRefresh
-Fired by 4chan X on the document after building or refreshing the JSON-based index.
+Fired by 4chan X on the document after inserting one or more posts into the index for the first time. It also fires ones on the non-JSON index after all posts are processed.
 
 ### OpenSettings
 Fire this event on the document to open the settings dialog.  Pass a string containing the section name as the `detail` to open a specific section.
