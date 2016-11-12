@@ -49,6 +49,13 @@ http://engine.4chan-ads.org
 https://engine.4chan-ads.org
 ```
 
+In your ad blocker, you can unblock the banner ads by adding these exception rules to your filter list:
+```
+@@||s.zkcdn.net/ados.js$script,domain=boards.4chan.org
+@@||engine.4chan-ads.org/ados$script,domain=boards.4chan.org
+@@||s.zkcdn.net/Advertisers$image,domain=boards.4chan.org
+```
+
 ### How do I disable the fixed header?
 Uncheck `Fixed Header`
 
