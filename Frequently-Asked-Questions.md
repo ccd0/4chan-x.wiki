@@ -54,6 +54,10 @@ In your ad blocker, you can unblock the banner ads by adding these exception rul
 @@||s.zkcdn.net/ados.js$script,domain=boards.4chan.org
 @@||engine.4chan-ads.org/ados$script,domain=boards.4chan.org
 @@||s.zkcdn.net/Advertisers$image,domain=boards.4chan.org
+@@||static.4chan-ads.org/Advertisers$image,domain=boards.4chan.org
+boards.4chan.org#@#.topad
+boards.4chan.org#@#[width="468"]
+boards.4chan.org#@#[width="728"]
 ```
 
 ### How do I disable the fixed header?
