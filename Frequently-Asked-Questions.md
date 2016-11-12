@@ -41,7 +41,13 @@ This is generally caused by your computer's time zone being set wrong.
 ### <a name="ads">Why aren't banner ads showing up?
 Due to a recent history of ads on 4chan causing unwanted behavior such as redirecting to other sites, 4chan X blocks unnecessary Javascript. The efficacy of 4chan X's blocking varies from browser to browser, and the use of an ad blocker is still recommended.
 
-If you want to allow Javascript from a particular site, add it in the `Javascript Whitelist` field at the bottom of the `Advanced` tab in your settings.
+If you want to unblock just the banner ads which 4chan has always had, add or uncomment these lines in the `Javascript Whitelist` field at the bottom of the `Advanced` tab in your settings:
+```
+http://s.zkcdn.net/ados.js
+https://s.zkcdn.net/ados.js
+http://engine.4chan-ads.org
+https://engine.4chan-ads.org
+```
 
 ### How do I disable the fixed header?
 Uncheck `Fixed Header`
