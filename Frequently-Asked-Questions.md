@@ -143,7 +143,7 @@ Other than 4chan itself, 4chan X communicates with these sites:
 
 - 4chan X automatically looks up the titles of links to YouTube, Vimeo, DailyMotion, SoundCloud, and Github Gists.  To disable this, turn off the `Link Title` option in your settings.  For Youtube link titles in particular, 4chan X sends its API key in addition to the link.  Google measures the Youtube link title traffic coming from 4chan X, and provides me with usage statistics, but does not identify users to me.
 
-- If you have `Cover Preview` enabled and hover over a link to a supported service (currently YouTube and DailyMotion), 4chan X will load a preview thumbnail.
+- If you have `Cover Preview` enabled (on by default) and hover over a link to a supported service (currently YouTube and DailyMotion), 4chan X will load a preview thumbnail.
 
 - If you have embedding enabled and click an `(embed)` link, 4chan X will load content from the linked site.  If you have `Auto-embed` turned on (it is off by default), 4chan X will do this automatically without you clicking on the `(embed)` links.
 
