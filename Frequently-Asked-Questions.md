@@ -9,7 +9,7 @@ This happens when 4chan X can't load the catalog JSON (`a.4cdn.org/BOARD/catalog
 * The web filter component of your antivirus is malfunctioning.
 
 ### <a name="connection-errors"><a name="what-does-4chan-x-encountered-an-error-while-posting-please-try-again-mean">Why did 4chan X have a connection error while posting?
-**8 May 2017: If you are having connection errors when posting certain text, it is because of an extra captcha 4chan wants you to solve. It is not implemented correctly on 4chan's end yet (CORS headers are missing). To make your post go through, you will need to use the post form at the top of the page (click the "[Original Form]" link).**
+**8 May 2017: If you are having connection errors when posting certain text, it is because of an extra captcha Cloudflare wants you to solve before allowing your post to go through to 4chan. It is not yet integrated correctly with 4chan yet (CORS headers are missing). To make your post go through, you will need to use the post form at the top of the page (click the "[Original Form]" link).**
 
 Either 4chan X was not able to post, or it did not receive a response from 4chan after posting. Possible reasons:
 * A connection error with `sys.4chan.org` or with your network happened. You should update the thread to check if your post got through before retrying, as sometimes 4chan will accept the post but fail to send a confirmation message.
