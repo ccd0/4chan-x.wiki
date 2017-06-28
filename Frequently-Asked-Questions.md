@@ -1,6 +1,18 @@
 ### I uninstalled 4chan X and now Quick Reply, inline expansion, quote previewing, and other features don't work. How do I fix it?
 4chan X disables the native extension, so if you uninstall 4chan X, and you want to use the functionality of the native extension, you'll need to re-enable it. To do this, click the [Settings] link in the top right corner, uncheck "Disable the native extension" in the panel that appears, and click the "Save Settings" button.
 
+### <a name="error-reading-metadata">Why is 4chan X telling me every image/video I try to post is corrupt? Why are thumbnails in the Quick Reply not showing up?
+
+Your ad blocker may be blocking `blob:` URIs on 4chan. You will need to add an exception to your filter lists to get all features of 4chan X to work properly. However, you should still be able to post the files regardless of the warning.
+
+In uBlock Origin:
+`@@||4chan.org^*$csp=default-src 'self' * data: 'unsafe-inline' 'unsafe-eval'`
+
+In Adblock Plus:
+`@@|blob:$image,domain=4chan.org`
+
+For more info/help, see https://github.com/ccd0/4chan-x/issues/1417.
+
 ### <a name="connection-errors-index">Why am I getting a connection error message and a blank index page?
 This happens when 4chan X can't load the catalog JSON (`a.4cdn.org/BOARD/catalog.json`) for the board. Possible reasons:
 * A connection error with your network happened. Try reloading the page.
@@ -27,18 +39,6 @@ If you are using **NoScript**, allow the domain of the URL that was blocked.
 If you are using an **ad blocker**, you may need to add an exception rule for the URL that was blocked.
 
 If you don't know the extension causing the problem, temporarily disable all other extensions, and turn them on one by one until you find the extension responsible.
-
-### <a name="error-reading-metadata">Why is 4chan X telling me every image/video I try to post is corrupt? Why are thumbnails in the Quick Reply not showing up?
-
-Your ad blocker may be blocking `blob:` URIs on 4chan. You will need to add an exception to your filter lists to get 4chan X to work properly.
-
-In uBlock Origin:
-`@@||4chan.org^*$csp=default-src 'self' * data: 'unsafe-inline' 'unsafe-eval'`
-
-In Adblock Plus:
-`@@|blob:$image,domain=4chan.org`
-
-For more info/help, see https://github.com/ccd0/4chan-x/issues/1417.
 
 ### Why is 4chan X asking for permission to show desktop notifications?
 `Desktop Notifications` is enabled in your 4chan X settings, but you have yet to allow it in your browser's settings.  You must grant permission individually on `http://boards.4chan.org` and `https://boards.4chan.org` for 4chan X to show notifications there.
