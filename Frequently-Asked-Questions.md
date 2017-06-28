@@ -28,6 +28,18 @@ If you are using an **ad blocker**, you may need to add an exception rule for th
 
 If you don't know the extension causing the problem, temporarily disable all other extensions, and turn them on one by one until you find the extension responsible.
 
+### <a name="error-reading-metadata">Why is 4chan X telling me every image/video I try to post is corrupt? Why are thumbnails in the Quick Reply not showing up?
+
+Your ad blocker may be blocking `blob:` URIs on 4chan. You will need to add an exception to your filter lists to get 4chan X to work properly.
+
+In uBlock Origin:
+`@@||4chan.org^*$csp=default-src 'self' * data: 'unsafe-inline' 'unsafe-eval'`
+
+In Adblock Plus:
+`@@|blob:$image,domain=4chan.org`
+
+For more info/help, see https://github.com/ccd0/4chan-x/issues/1417.
+
 ### Why is 4chan X asking for permission to show desktop notifications?
 `Desktop Notifications` is enabled in your 4chan X settings, but you have yet to allow it in your browser's settings.  You must grant permission individually on `http://boards.4chan.org` and `https://boards.4chan.org` for 4chan X to show notifications there.
 
