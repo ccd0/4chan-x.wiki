@@ -6,9 +6,11 @@
 Your ad blocker may be blocking `blob:` URIs on 4chan. You will need to add an exception to your filter lists to get all features of 4chan X to work properly. However, you should still be able to post the files regardless of the warning.
 
 In uBlock Origin:
+
 `@@||4chan.org^*$csp=default-src 'self' * data: 'unsafe-inline' 'unsafe-eval'`
 
 In Adblock Plus:
+
 `@@|blob:$image,domain=4chan.org`
 
 For more info/help, see https://github.com/ccd0/4chan-x/issues/1417.
