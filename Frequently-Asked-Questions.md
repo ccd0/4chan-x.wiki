@@ -157,7 +157,7 @@ Other than 4chan itself, 4chan X communicates with these sites:
 
 - 4chan X automatically redirects links to dead threads to various archives, listed [here](https://github.com/ccd0/4chan-x/blob/master/src/Archive/archives.json).  4chan X also replaces dead links with links to archive sites, and fetches deleted posts and images from archive sites.  On boards archived by [fgts.jp](https://fgts.jp/), when you report a post for illegal content, 4chan X will also load a report form page from [fgts.jp](https://fgts.jp/) so you can report it to them as well.  You can turn these features off by disabling the `404 Redirect`, `Archive Report`, and `Resurrect Quotes` settings.
 
-- 4chan X automatically looks up the titles of links to YouTube, Vimeo, DailyMotion, SoundCloud, and Github Gists.  To disable this, turn off the `Link Title` option in your settings.  For Youtube link titles in particular, 4chan X sends its API key in addition to the link.  Google measures the Youtube link title traffic coming from 4chan X, and provides me with usage statistics, but does not identify users to me.
+- 4chan X automatically looks up the titles of links to YouTube, Vimeo, DailyMotion, SoundCloud, Clyp, and Github Gists.  To disable this, turn off the `Link Title` option in your settings.  For Youtube link titles in particular, 4chan X sends its API key in addition to the link.  Google measures the Youtube link title traffic coming from 4chan X, and provides me with usage statistics, but does not identify users to me.
 
 - If you have `Cover Preview` enabled (on by default) and hover over a link to a supported service (currently YouTube and DailyMotion), 4chan X will load a preview thumbnail.
 
