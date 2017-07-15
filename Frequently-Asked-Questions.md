@@ -11,7 +11,7 @@ In uBlock Origin:
 
 In Adblock Plus:
 
-` @@|blob:$image,media,domain=4chan.org`
+`@@|blob:$image,media,domain=4chan.org`
 
 For more info/help, see https://github.com/ccd0/4chan-x/issues/1417.
 
