@@ -55,6 +55,15 @@ postID   | Post number posted, as an integer. Equal to `threadID` for OPs.
 
 This event is also fired by loadletter's fork. Note that as of v2.40.42, loadletter's fork passes `threadID` and `postID` as strings.
 
+### SaveCaptcha
+Fire this event on the document to add a solved captcha to 4chan X's cache. Pass an object with the following fields as the `detail`:
+
+field     | description
+----------|------------
+challenge | Value of `recaptcha_challenge_field` for Recaptcha v1. Omit this field for Recaptcha v2.
+response  | Value of `recaptcha_response_field` for Recaptcha v1, or of `g-recaptcha-response` for Recaptcha v2.
+timeout   | Time at which captcha expires, measured in milliseconds since 01 Jan 1970 UTC.
+
 ### ThreadUpdate
 Fired by 4chan X on the document when the thread is updated or dies.
 
