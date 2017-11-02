@@ -18,7 +18,7 @@ Users looking for other sites should also check out these lists:
 ### /asp/
 
 ### /b/
-
+[Mewch](https://mewch.net/)
 ### /bant/
 
 ### /biz/
@@ -52,7 +52,7 @@ Users looking for other sites should also check out these lists:
 ### /gif/
 
 ### /h/
-
+[NewFapChan](http://www.newfapchan.org/)
 ### /hc/
 
 ### /his/
