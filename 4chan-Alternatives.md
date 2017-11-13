@@ -35,8 +35,8 @@ Mewch or ChanPink is an English speaking realtime imageboard. Originally created
 ### /co/
 
 ### /d/
-# [NewFapchan](http://newfapchan.org)
-NewFapchan is an imageboard dedicated to various types of pornography. The software which powers it is currently out-of-date, and we are (currently) in the process of upgrading our entire stack: Our imageboard software, our operating system, and we also plan to implement HTTPS ASAP. Consolidation of the many, many boards may also be planned. The site should be ready to take new users relatively soon, and we plan to provide a stable home to 4chan users who need to escape the realms of captcha. Rather than using captcha as an anti-spam strategy, we will use software-based mechanisms to make spam harder. This includes things like a maxmium-threads-per-hour limit, among other things. NewFapchan has an extensive history, being launched in 2011, and has passed many hands. We hope to provide a stable home for 3D and 2D pornography alike. If you have any questions regarding NFC, its security or future, you may contact one of the administrators on our IRC channel: #newfapchan @ irc.rizon.net. Thank you for considering us.
+# [Fapchan](http://fapchan.org)
+Fapchan is an imageboard dedicated to pornographic imagery with a long history. Founded in the mid-2000s, fapchan is one of the older imageboards around. Boards for 2D, 3D, Erotic Hypnosis, Feminization, Guro, and more are available and ready to be posted on! Questions regarding the site? Hop by /dev/ and you can expect a prompt response to any questions you may have about the site.
 ### /diy/
 
 ### /e/
