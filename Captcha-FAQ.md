@@ -24,6 +24,14 @@ Google has blocked you from using Recaptcha entirely. If the strategies for the 
 
 The captcha can be trivially automated by inputting a large number of random guesses, using multiple proxies to circumvent Google's rate limiting. Some have reported success with [neural networks](https://desuarchive.org/qa/thread/1784152/#1785846). The captcha does not stop spambots, but can slow them down. Spamming can also be done by paying humans for captcha solves.
 
+### Why do I have to copy a code when "Force Noscript Captcha" is turned on but other users don't?
+
+Having to copy a code is the default behavior of Google's no-script fallback captcha, but 4chan X automates the process as part of the "Captcha Fixes" feature. If this feature is disabled or not working, you may need to copy the code yourself. Currently there is a [bug in Greasemonkey 4](https://github.com/greasemonkey/greasemonkey/issues/2574) causing userscripts not to work on pages loaded in frames, which breaks the "Captcha Fixes" features. If this is important to you, try using Violentmonkey or Tampermonkey for now.
+
+### What else does "Captcha Fixes" do?
+
+It allows you to solve captchas with the number pad or the "uiojklm,." characters. And if using the mouse on the noscript captcha, it allows you to click anywhere in the square instead of just on the checkbox.
+
 ### What alternatives are available if I can't solve the captcha and don't want to buy a pass? Are there plans for 4chan X to work with any of them?
 
 A large list of imageboards can be found here:
