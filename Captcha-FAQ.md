@@ -35,13 +35,16 @@ It allows you to solve captchas with the number pad or the "uiojklm,." character
 ### What alternatives are available if I can't solve the captcha and don't want to buy a pass? Are there plans for 4chan X to work with any of them?
 
 A large list of imageboards can be found here:
-https://docs.google.com/document/d/1t10VI-sccy1CfAeMZHwmCS_7agIHFo_B5ipMjzsMtTg/edit?pli=1
+- https://docs.google.com/document/d/1t10VI-sccy1CfAeMZHwmCS_7agIHFo_B5ipMjzsMtTg/edit?pli=1
+
 Some other lists can be found at:
-http://www.allchans.org/
-http://www.1ch.us/
+- http://www.allchans.org/
+- http://www.1ch.us/
+
 There is also an effort to document imageboards in machine-friendly format here:
-https://github.com/ccd0/imageboards.json
+- https://github.com/ccd0/imageboards.json
+
 There is also a small open list of imageboards inviting 4chan users who want to get away from the captcha issues here:
-https://github.com/ccd0/4chan-x/wiki/4chan-Alternatives
+- https://github.com/ccd0/4chan-x/wiki/4chan-Alternatives
 
 There is an effort underway to make 4chan X work on imageboards based on Tinyboard or its successor software vichan. If successful, this may be extended to other imageboard scripts.
