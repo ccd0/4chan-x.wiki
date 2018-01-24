@@ -1,3 +1,19 @@
+### <a name="error-reading-metadata"> Can I use 4chan X on imageboards other than 4chan?
+
+There is an effort underway to make 4chan X work on imageboards based on Tinyboard or its successor software vichan. If successful, this may be extended to other imageboard scripts. Although incomplete and buggy, you can try it out on the [beta version](https://www.4chan-x.net/builds/4chan-X-beta.user.js) of 4chan X. After installing the beta version, add the site you want to enable 4chan X on to the user `@match` rules. In the instructions below, replace "examplechan.com" with the site you want to add:
+  - Greasemonkey 4: [Not implemented yet](https://github.com/greasemonkey/greasemonkey/issues/2728). Use Violentmonkey or Tampermonkey for now, or edit the script if you are not auto-updating.
+  - Greasemonkey 3: Go to the "User Scripts" tab of about:addons, find 4chan X, and click "Options". On the "User Settings" tab, click the "Add" button next to "Matched Pages". Enter `https://examplechan.com/*`.
+  - Violentmonkey: Open the Violentmonkey settings page and find 4chan X. Click the edit button (looks like `</>`). Go to the "Settings" tab and enter `https://examplechan.com/*` in the "@match rules" field. Click save.
+  - Tampermonkey: Open the Tampermonkey settings page, go to the "Installed userscripts" tab, and find 4chan X. Click the edit button (pencil on paper). Go to the "Settings" tab and click the "Add" button below "User matches". Enter `https://examplechan.com/*`.
+  - If you are not auto-updating 4chan X, you can also edit the script, adding `// @match https://examplechan.com/*` (recommended) or `// @include https://examplechan.com/*` (some browsers / script engines may not support `@match`) after the existing `// @include` lines.
+
+To know if your site is using Tinyboard or vichan, look at the bottom of the page, where it should be noted. A large list of imageboards, including the software they use, is available at:
+
+https://docs.google.com/document/d/1t10VI-sccy1CfAeMZHwmCS_7agIHFo_B5ipMjzsMtTg/edit?pli=1
+
+### I'm having trouble with the captcha. How can I fix it?
+See the [[Captcha FAQ]] page.
+
 ### I uninstalled 4chan X and now Quick Reply, inline expansion, quote previewing, and other features don't work. How do I fix it?
 4chan X disables the native extension, so if you uninstall 4chan X, and you want to use the functionality of the native extension, you'll need to re-enable it. To do this, click the [Settings] link in the top right corner, uncheck "Disable the native extension" in the panel that appears, and click the "Save Settings" button.
 
@@ -143,6 +159,7 @@ Below is a list of the data stored by 4chan X.  All of this is kept on your own 
 - The times of recent posts you have made, from which the cooldown has yet to expire.
 - The position and size of various dialogs.
 - Autodetected browser properties, such as autohiding scroll bars.
+- The sites you are using 4chan X on, and autodetected information about each site such as its URL and the software it is using.
 - The last version of 4chan X run.
 
 4chan X does *not* currently recognize private browsing or incognito mode.  If you use 4chan X in private browsing or incognito mode, you will have to clear the history and other information it stores manually.
@@ -151,7 +168,7 @@ Below is a list of the data stored by 4chan X.  All of this is kept on your own 
 
 ### Does 4chan X send data to any other sites?
 
-Other than 4chan itself, 4chan X communicates with these sites:
+Other than 4chan itself and other imageboards you configure it to run on, 4chan X communicates with these sites:
 
 - 4chan X periodically checks the sites it is configured to get archive list updates from (by default https://mayhemydg.github.io/archives.json/archives.json). You can turn this off by unchecking `Auto-update` in the `Archives` section of the `Advanced` settings page.
 
