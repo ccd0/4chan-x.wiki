@@ -1,6 +1,6 @@
 ### What happened to the text version of the captcha?
 
-4chan doesn't support it anymore. Google is planning to shut it down on its end on [March 31, 2008](https://developers.google.com/recaptcha/docs/faq#what-happens-to-recaptcha-v1), and has been making it increasingly vulnerable to automatic solving to encourage sites to upgrade to its "improved" version 2 of Recaptcha.
+4chan doesn't support it anymore. Google is planning to shut it down on its end on [March 31, 2018](https://developers.google.com/recaptcha/docs/faq#what-happens-to-recaptcha-v1), and has been making it increasingly vulnerable to automatic solving to encourage sites to upgrade to its "improved" version 2 of Recaptcha.
 
 ### Sometimes I can post without filling out the captcha. Why is that?
 
