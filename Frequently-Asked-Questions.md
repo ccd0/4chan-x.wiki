@@ -9,7 +9,7 @@ There is an effort underway to make 4chan X work on imageboards based on Tinyboa
 
 To know if your site is using Tinyboard or vichan, look at the bottom of the page, where it should be noted. A large list of imageboards, including the software they use, is available at:
 
-https://docs.google.com/document/d/1t10VI-sccy1CfAeMZHwmCS_7agIHFo_B5ipMjzsMtTg/edit?pli=1
+https://docs.google.com/document/d/1-xxHkBnhIg3UKUQlkVYdSKkGgyAWkvJVjTTMNCIpqOo/
 
 ### I'm having trouble with the captcha. How can I fix it?
 See the [[Captcha FAQ]] page.
