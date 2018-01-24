@@ -47,4 +47,4 @@ There is also an effort to document imageboards in machine-friendly format here:
 There is also a small open list of imageboards inviting 4chan users who want to get away from the captcha issues here:
 - https://github.com/ccd0/4chan-x/wiki/4chan-Alternatives
 
-There is an effort underway to make 4chan X work on imageboards based on Tinyboard or its successor software vichan. If successful, this may be extended to other imageboard scripts.
+There is an effort underway to make 4chan X work on imageboards based on Tinyboard or its successor software vichan. If successful, this may be extended to other imageboard scripts. Although incomplete and buggy, you can try it out on the [beta version](https://www.4chan-x.net/builds/4chan-X-beta.user.js) of 4chan X. See [these instructions](https://github.com/ccd0/4chan-x/wiki/Frequently-Asked-Questions/#other-imageboards).
