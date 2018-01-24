@@ -2,8 +2,9 @@ This is a list of imageboards welcoming 4chan users affected by the termination 
 
 Users looking for other sites should also check out these lists:
 
+- https://docs.google.com/document/d/1-xxHkBnhIg3UKUQlkVYdSKkGgyAWkvJVjTTMNCIpqOo/
 - http://www.allchans.org/
-- https://docs.google.com/document/d/1t10VI-sccy1CfAeMZHwmCS_7agIHFo_B5ipMjzsMtTg/edit?pli=1
+- http://www.1ch.us/
 
 ### /3/
 
