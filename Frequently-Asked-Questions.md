@@ -1,4 +1,4 @@
-### <a name="error-reading-metadata"> Can I use 4chan X on imageboards other than 4chan?
+### <a name="other-imageboards"> Can I use 4chan X on imageboards other than 4chan?
 
 There is an effort underway to make 4chan X work on imageboards based on Tinyboard or its successor software vichan. If successful, this may be extended to other imageboard scripts. Although incomplete and buggy, you can try it out on the [beta version](https://www.4chan-x.net/builds/4chan-X-beta.user.js) of 4chan X. After installing the beta version, add the site you want to enable 4chan X on to the user `@match` rules. In the instructions below, replace "examplechan.com" with the site you want to add:
   - Greasemonkey 4: [Not implemented yet](https://github.com/greasemonkey/greasemonkey/issues/2728). Use Violentmonkey or Tampermonkey for now, or edit the script if you are not auto-updating.
