@@ -35,7 +35,7 @@ It allows you to solve captchas with the number pad or the "uiojklm,." character
 ### What alternatives are available if I can't solve the captcha and don't want to buy a pass? Are there plans for 4chan X to work with any of them?
 
 A large list of imageboards can be found here:
-- https://docs.google.com/document/d/1t10VI-sccy1CfAeMZHwmCS_7agIHFo_B5ipMjzsMtTg/edit?pli=1
+https://docs.google.com/document/d/1-xxHkBnhIg3UKUQlkVYdSKkGgyAWkvJVjTTMNCIpqOo/
 
 Some other lists can be found at:
 - http://www.allchans.org/
