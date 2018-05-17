@@ -1,7 +1,8 @@
 ### <a name="other-imageboards"> Can I use 4chan X on imageboards other than 4chan?
 
-There is an effort underway to make 4chan X work on imageboards based on Tinyboard or its successor software vichan. If successful, this may be extended to other imageboard scripts. Although incomplete and buggy, you can try it out by installing the [beta version](https://www.4chan-x.net/builds/4chan-X-beta.user.js) of 4chan X (click the link after installing 
-[Violentmonkey](https://violentmonkey.github.io/get-it/) or [Tampermonkey](https://tampermonkey.net/)). After installing the beta version, enable 4chan X on the sites you want by adding them to the user `@match` rules. In the instructions below, replace "examplechan.com" with the site you want to add:
+There is an effort underway to make 4chan X work on imageboards based on Tinyboard or its successor software vichan. This may be extended to other imageboard scripts in the future. Only a subset of 4chan X's features are available so far. You must be using the userscript version of 4chan X, not the Chrome extension.
+
+To enable 4chan X on another imageboard, add the site to the user `@match` rules. In the instructions below, replace "examplechan.com" with the site you want to add:
   - for Violentmonkey: Open the Violentmonkey settings page and find 4chan X. Click the edit button (looks like `</>`). Go to the "Settings" tab and enter `https://examplechan.com/*` in the "@match rules" field. Click save.
   - for Tampermonkey: Open the Tampermonkey settings page, go to the "Installed userscripts" tab, and find 4chan X. Click the edit button (pencil on paper). Go to the "Settings" tab and click the "Add" button below "User matches". Enter `https://examplechan.com/*`.
   - for Greasemonkey 4: [Not implemented yet](https://github.com/greasemonkey/greasemonkey/issues/2728). Use Violentmonkey or Tampermonkey for now, or edit the script if you are not auto-updating.
