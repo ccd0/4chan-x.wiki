@@ -34,6 +34,9 @@ In Adblock Plus:
 For more info/help, see https://github.com/ccd0/4chan-x/issues/1417.
 
 ### <a name="connection-errors-index">Why am I getting a connection error message and a blank index page?
+**17 Sep 2018: Currently ad blockers using EasyList are causing this problem due to blocking all third-party AJAX requests on 4chan. Until it is resolved, you can add this to your filter list ("My Filters" tab in uBlock Origin):**
+```@@||4cdn.org$xmlhttprequest,domain=4chan.org```
+
 This happens when 4chan X can't load the catalog JSON (`a.4cdn.org/BOARD/catalog.json`) for the board. Possible reasons:
 * A connection error with your network happened. Try reloading the page.
 * A temporary problem on 4chan's end. You may be able to get 4chan X to work by disabling the `JSON Index` option.
