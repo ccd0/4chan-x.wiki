@@ -19,7 +19,7 @@ See the [[Captcha FAQ]] page.
 ### I uninstalled 4chan X and now Quick Reply, inline expansion, quote previewing, and other features don't work. How do I fix it?
 4chan X disables the native extension, so if you uninstall 4chan X, and you want to use the functionality of the native extension, you'll need to re-enable it. To do this, click the [Settings] link in the top right corner, uncheck "Disable the native extension" in the panel that appears, and click the "Save Settings" button.
 
-### <a name="error-reading-metadata">Why is 4chan X telling me every image/video I try to post is corrupt?<br>Or: Why are thumbnails in the Quick Reply not showing up?<br>Or: Why isn't 4chan X working as a Violentmonkey script on Firefox?
+### <a name="error-reading-metadata">Why is 4chan X telling me every image/video I try to post is corrupt?<br>Or: Why are thumbnails in the Quick Reply not showing up?<br>Or: Why am I getting errors when trying to edit files?<br>Or: Why isn't 4chan X working as a Violentmonkey script on Firefox?
 
 Your ad blocker may be blocking `blob:` URIs on 4chan. You will need to add an exception to your filter lists to get all features of 4chan X to work properly. However, you should still be able to post the files regardless of the warning.
 
