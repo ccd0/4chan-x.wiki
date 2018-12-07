@@ -7,7 +7,7 @@
 Fired by 4chan X on the document after it has finished its initial processing of all posts and threads in the original page.
 
 ### PostsInserted
-Fired by 4chan X after inserting one or more posts or clones of posts into the document. The target is a common ancestor of the inserted posts. Note that this may be fired multiple times on the same post in cases where it is removed and re-inserted, and may be fired before the page finished loading and before `4chanXInitFinished`.
+Fired by 4chan X after inserting or detecting the insertion of one or more posts or clones of posts into the document. The target is a common ancestor of the inserted posts. Note that this may be fired multiple times on the same post in cases where it is removed and re-inserted, and may be fired before the page finished loading and before `4chanXInitFinished`.
 
 ### IndexRefresh
 Fired by 4chan X on the document after inserting one or more posts into the index for the first time. It also fires ones on the non-JSON index after all posts are processed.
