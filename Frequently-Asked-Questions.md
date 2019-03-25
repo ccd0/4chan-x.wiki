@@ -11,7 +11,7 @@ To enable 4chan X on another imageboard, add the site to the user `@match` rules
 
 To know if your site is using Tinyboard or vichan, look at the bottom of the page, where it should be noted. A large list of imageboards, including the software they use, is available at:
 
-https://docs.google.com/document/d/1-xxHkBnhIg3UKUQlkVYdSKkGgyAWkvJVjTTMNCIpqOo/
+https://github.com/ccd0/imageboards.json/
 
 ### I'm having trouble with the captcha. How can I fix it?
 See the [[Captcha FAQ]] page.
