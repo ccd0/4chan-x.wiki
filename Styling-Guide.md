@@ -31,6 +31,8 @@ Here's an explanation of some of the general classes 4chan X adds:
 - `ua-gecko`, `ua-blink`, `ua-webkit`, and `ua-edge` are added to the document depending on the [web browser engine](https://en.wikipedia.org/wiki/Web_browser_engine) being used. For example, `gecko` would be added for Firefox, `blink` for Chrome, `webkit` for Safari, and `edge` for MS Edge.
 - Theme classes are added depending on the user's choice of theme from the style selector. These are: `yotsuba`, `yotsuba-b`, `futaba`, `burichan`, `tomorrow`, and `photon`.
 - `index`, `thread-view`, `catalog`, and `archive` are also added to the document to make things easier for you to style based on the type of page you're on.
+- `sw-yotsuba` and `sw-tinyboard` are added to the document depending on the type of software the site is running.
+- A `data-host` attribute (not class) is added to the document to indicate the site you are on by its domain name. Any leading "www." is truncated, and "4chan.org" is used for all 4chan domains.
 
 Example:   
 `:root.gecko.index #qr { background-color: black; }`
