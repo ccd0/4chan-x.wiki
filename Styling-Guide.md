@@ -28,7 +28,7 @@ If you open your browser's element inspector (usually Inspect Element on right c
 
 Here's an explanation of some of the general classes 4chan X adds:
 - All v3 based 4chan X forks add a `fourchan-x` class to the document. You can use this if you want to support more than just 4chan X, like if 4chan Plus had a `#qr` that needed different styling from 4chan X's.
-- `gecko`, `blink`, `webkit`, and `edge` are added to the document depending on the [web browser engine](https://en.wikipedia.org/wiki/Web_browser_engine) being used. For example, `gecko` would be added for Firefox, `blink` for Chrome, `webkit` for Safari, and `edge` for MS Edge.
+- `ua-gecko`, `ua-blink`, `ua-webkit`, and `ua-edge` are added to the document depending on the [web browser engine](https://en.wikipedia.org/wiki/Web_browser_engine) being used. For example, `gecko` would be added for Firefox, `blink` for Chrome, `webkit` for Safari, and `edge` for MS Edge.
 - Theme classes are added depending on the user's choice of theme from the style selector. These are: `yotsuba`, `yotsuba-b`, `futaba`, `burichan`, `tomorrow`, and `photon`.
 - `index`, `thread-view`, `catalog`, and `archive` are also added to the document to make things easier for you to style based on the type of page you're on.
 
