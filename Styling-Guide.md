@@ -15,7 +15,7 @@ First things first: You're going to need a general knowledge of CSS in order to 
 
 To view the basics of CSS, you can start with [the CSS syntax article on w3schools.com](http://www.w3schools.com/css/css_syntax.asp) and working your way through. When you feel pretty comfortable, you can use the [Mozilla CSS reference](https://developer.mozilla.org/en-US/docs/CSS/CSS_Reference) page for *anything* you need to know about CSS.
 
-Once you have the basics down, you can write some CSS with the Stylish extension (for [Firefox](https://addons.mozilla.org/en-US/firefox/addon/stylish/?src=external-userstyleshome) and [Chrome](https://chrome.google.com/webstore/detail/stylish/fjnbnpbmkenffdnngjfgmeleoegfcffe)). [See the Stylish wiki](https://github.com/JasonBarnabe/stylish/wiki) for tips on writing your first userstyle.
+Once you have the basics down, you can write some CSS with a userstyle manager like the Stylus extension (for [Firefox](https://addons.mozilla.org/en-US/firefox/addon/styl-us/) and [Chrome](https://chrome.google.com/webstore/detail/stylus/clngdbkpkpeebahjckkjfobafhncgmne)). [See the Stylus wiki](https://github.com/openstyles/stylus/wiki) for tips on writing your first userstyle.
 
 ## <a name="document"/> Document Classes
 4chan X, like many other modern websites, adds many different classes to the document based on the options.
