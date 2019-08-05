@@ -153,8 +153,6 @@ In an earlier version of 4chan X not maintained by me, error reports were automa
 
 The ancient copypasta about 4chan X being a botnet was always a troll, as you can verify by [compiling 4chan X yourself](https://github.com/ccd0/4chan-x/blob/master/CONTRIBUTING.md#development--contribution).
 
-If you're concerned about data sent to third-party websites as a result of the operation of 4chan X's features, read the sections below.
-
 ### Does 4chan X send data to any other sites?
 
 Other than 4chan itself and other imageboards you configure it to run on, 4chan X communicates with these sites:
