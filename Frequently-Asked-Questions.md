@@ -145,6 +145,7 @@ Everyone is encouraged to review the source code of 4chan X to make sure it's no
 4chan X doesn't spy on you or sell information to third parties.  The only ways that information is sent to me as a result of you using 4chan X are:
 
 - You visiting the 4chan X website.
+- You posting information to the bug tracker.
 - Your browser / user script manager checking for updates to 4chan X.
 - Aggregated usage statistics from Youtube's video title API.
 
