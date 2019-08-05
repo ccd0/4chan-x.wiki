@@ -160,7 +160,7 @@ Other than 4chan itself and other imageboards you configure it to run on, 4chan 
 
 - 4chan X periodically checks the sites it is configured to get archive list updates from (by default https://mayhemydg.github.io/archives.json/archives.json). You can turn this off by unchecking `Auto-update` in the `Archives` section of the `Advanced` settings page.
 
-- 4chan X automatically redirects links to dead threads to various archives, listed [here](https://github.com/ccd0/4chan-x/blob/master/src/Archive/archives.json).  4chan X also replaces dead links with links to archive sites, and fetches deleted posts and images from archive sites.  On boards archived by [fgts.jp](https://fgts.jp/), when you report a post for illegal content, 4chan X will also load a report form page from [fgts.jp](https://fgts.jp/) so you can report it to them as well.  You can turn these features off by disabling the `404 Redirect`, `Archive Report`, and `Resurrect Quotes` settings.
+- 4chan X automatically redirects links to dead threads to various archives, listed [here](https://github.com/ccd0/4chan-x/blob/master/src/Archive/archives.json).  4chan X also replaces dead links with links to archive sites, and fetches deleted posts and images from archive sites.  When you report a post for illegal content, 4chan X will offer the option to report it to the archives as well.  You can turn these features off by disabling the `404 Redirect`, `Archive Report`, and `Resurrect Quotes` settings.
 
 - 4chan X automatically looks up the titles of links to YouTube, Vimeo, DailyMotion, Streamable, SoundCloud, Clyp, and Github Gists.  To disable this, turn off the `Link Title` option in your settings.  For Youtube link titles in particular, 4chan X sends its API key in addition to the link.  Google measures the Youtube link title traffic coming from 4chan X, and provides me with usage statistics, but does not identify users to me.
 
@@ -175,6 +175,10 @@ Other than 4chan itself and other imageboards you configure it to run on, 4chan 
 - If captchas are enabled on a board and you're not using a 4chan Pass, 4chan X will connect with Google to obtain and validate captchas.  4chan's API key for Recaptcha is sent as part of these requests.  If you don't have Javascript from Google blocked, Google will run its own Javascript as part of the captcha and may collect other information, the extent of which is unknown to me since the code is obfuscated.  For more info, you will have to consult Google's [privacy policy](https://www.google.com/intl/en/policies/privacy/).  4chan X is not a content blocker, and choosing `Force Noscript Captcha` does not stop Google's Javascript from running; it merely makes 4chan X's Quick Reply work if you have blocked that Javascript with another extension.
 
 - If you open the Tegaki controls and the Tegaki script fails to load from s.4cdn.org, then 4chan X will attempt to load it from an alternate location on rawgit.com.
+
+- If you enable the `Captcha Solving Service` setting, 4chan X will request captchas from the chosen site using your API key.
+
+- If you are using 4chan X on multiple sites and watch threads on another site, 4chan X will request data about the threads from the other site's API at regular intervals (if `Auto Update` is on) and when you manually refresh.
 
 - In addition to what 4chan X sends to these sites, depending on your browser privacy settings, your browser may also send various other information in the headers.  This often includes a referrer header indicating which site or page you were on at the time, a user-agent header indicating the browser you're using, and various other details. To learn about what information your browser sends to websites in request headers, open the network tab of the console and inspect the various requests.
 
