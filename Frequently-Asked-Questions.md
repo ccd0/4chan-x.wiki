@@ -152,29 +152,7 @@ In an earlier version of 4chan X not maintained by me, error reports were automa
 
 The ancient copypasta about 4chan X being a botnet was always a troll, as you can verify by [compiling 4chan X yourself](https://github.com/ccd0/4chan-x/blob/master/CONTRIBUTING.md#development--contribution).
 
-If you're concerned about data stored on your own computer or sent to third-party websites as a result of the operation of 4chan X's features, read the sections below.
-
-### What data does 4chan X store about my 4chan browsing?
-
-Below is a list of the data stored by 4chan X.  All of this is kept on your own computer, unless you're using a browser sync service, in which case it may also be stored there.  In particular, if you use the Chrome extension version and you are signed into Chrome, this data will also be sent to Google to be synced across your devices.  As of this writing, Greasemonkey does not sync script data by default, and although the feature can be enabled by a hidden preference, it is not recommended as it is buggy and unsupported.  For other browsers and user script engines, consult the documentation.
-
-- Your settings.  Most of 4chan X's settings can be found in the settings dialog, but some are located in the menus in the header, thread watcher, and gallery.  Additionally, the index settings are at the top of the index, custom cooldown, if enabled, can be toggled in the Quick Reply, and custom board titles can be set by control+clicking on them.
-- The list of threads you are watching, along with all the information about those threads that's displayed in the thread watcher.
-- A list of hidden posts, kept until the threads are deleted.
-- A list of your posts, also kept until the threads are deleted. To keep your posts from being added to this list, uncheck `Mark Quotes of You` (or in v1.11.21.3+, `Remember Your Posts`) in your settings.
-- Your position (last read post) in each thread you have opened. To stop this from being recorded, uncheck `Remember Last Read Post` in your settings.
-- The timestamp of any hidden announcement.
-- The name and tripcode, if any, you last chose in the Quick Reply.
-- Captchas that you have cached.
-- The times of recent posts you have made, from which the cooldown has yet to expire.
-- The position and size of various dialogs.
-- Autodetected browser properties, such as autohiding scroll bars and Chrome's CORB/CORS bug.
-- The sites you are using 4chan X on, and autodetected information about each site such as its URL and the software it is using.
-- The last version of 4chan X run.
-
-4chan X does *not* currently recognize private browsing or incognito mode.  If you use 4chan X in private browsing or incognito mode, you will have to clear the history and other information it stores manually.
-
-4chan X currently shares your settings, post history, and other data between the HTTP and HTTPS versions of 4chan. If you are concerned about protecting your privacy against a man-in-the-middle attack, you should disable 4chan X on the HTTP version of 4chan and/or install [HTTPS Everywhere](https://www.eff.org/https-everywhere).
+If you're concerned about data sent to third-party websites as a result of the operation of 4chan X's features, read the sections below.
 
 ### Does 4chan X send data to any other sites?
 
@@ -202,6 +180,6 @@ Other than 4chan itself and other imageboards you configure it to run on, 4chan 
 
 - This should go without saying, but following any links added by 4chan X will cause your browser to request that page from the site.  For links that come from linkifying URLs in posts, 4chan X adds the `rel="noreferrer"` attribute to prevent referrers from being sent when you click them, but some browsers, particularly old versions, may not support this directive.
 
-- As explained [above](#does-4chan-x-collect-any-data-about-my-browsing), if you use a browser sync service such as Google Chrome's, your 4chan X settings and data will be stored in the cloud in addition to on your local machine.
+- If you use a browser sync service such as Google Chrome's, your 4chan X settings and data will be stored in the cloud in addition to on your local machine.
 
 - Your browser or user script manager will periodically check for and install new versions of 4chan X, unless you have disabled automatic updates or your browser / user script manager does not support them.  Updates will be checked for at either from [www.4chan-x.net](https://www.4chan-x.net/) or the Chrome store, depending on how you installed 4chan X.  If you installed 4chan X from a third-party mirror, your browser may check that mirror.
