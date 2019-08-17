@@ -24,6 +24,8 @@ Some browsers (Chrome and its clones including modern Firefox) make it difficult
 
 `||s.4cdn.org/js/extension.min.*.js$important`
 
+or if you use NoScript, try blocking scripts from `*.4cdn.org`.
+
 ### <a name="error-reading-metadata">Why is 4chan X telling me every image/video I try to post is corrupt?<br>Or: Why are thumbnails in the Quick Reply not showing up?<br>Or: Why am I getting errors when trying to edit files?<br>Or: Why isn't 4chan X working as a Violentmonkey script on Firefox?
 
 Your ad blocker may be blocking `blob:` URIs on 4chan. You will need to add an exception to your filter lists to get all features of 4chan X to work properly. However, you should still be able to post the files regardless of the warning.
