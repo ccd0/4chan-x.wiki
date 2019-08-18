@@ -1,8 +1,8 @@
 ### <a name="other-imageboards"> Can I use 4chan X on imageboards other than 4chan?
 
-There is an effort underway to make 4chan X work on imageboards based on Tinyboard or its successor software vichan. This may be extended to other imageboard scripts in the future. Only a subset of 4chan X's features are available so far. You must be using the userscript version of 4chan X, not the Chrome extension.
+There is an effort underway to make 4chan X work on imageboards based on Tinyboard, its successor software vichan, and the derivatives of vichan such as NPFchan and lainchan. This may be extended to other imageboard software in the future. Only a subset of 4chan X's features are available so far, but that subset is increasing. On some of the more active imageboards, 4chan X is now enabled by default.
 
-To enable 4chan X on another imageboard, add the site to the user `@match` rules. In the instructions below, replace "examplechan.com" with the site you want to add:
+To enable 4chan X on another imageboard for yourself, add the site to the user `@match` rules. You must be using the userscript version of 4chan X, not the Chrome extension. In the instructions below, replace "https://examplechan.com/" with the site you want to add:
   - for Violentmonkey: Open the Violentmonkey settings page and find 4chan X. Click the edit button (looks like `</>`). Go to the "Settings" tab and enter `https://examplechan.com/*` in the "@match rules" field. Click save.
   - for Tampermonkey: Open the Tampermonkey settings page, go to the "Installed userscripts" tab, and find 4chan X. Click the edit button (pencil on paper). Go to the "Settings" tab and click the "Add" button below "User matches". Enter `https://examplechan.com/*`.
   - for Greasemonkey 4: In the Greasemonkey menu, select "4chan X", then "User script options". Add `https://examplechan.com/*` under "User matches".
@@ -12,6 +12,17 @@ To enable 4chan X on another imageboard, add the site to the user `@match` rules
 To know if your site is using Tinyboard or vichan, look at the bottom of the page, where it should be noted. A large list of imageboards, including the software they use, is available at:
 
 https://github.com/ccd0/imageboards.json/
+
+### <a name="removing-imageboards"> How do I disable 4chan X on certain sites?
+
+This depends on how you have 4chan X installed. In the instructions below, replace "https://examplechan.com/" with the site you want to disable 4chan X on:
+  - for Violentmonkey: Open the Violentmonkey settings page and find 4chan X. Click the edit button (looks like `</>`). Go to the "Settings" tab and enter `https://examplechan.com/*` in the "@exclude rules" field. Click save.
+  - for Tampermonkey: Open the Tampermonkey settings page, go to the "Installed userscripts" tab, and find 4chan X. Click the edit button (pencil on paper). Go to the "Settings" tab, find the relevant entry under "Original includes", select it, and click "Add as User excludes".
+  - for Greasemonkey 4: In the Greasemonkey menu, select "4chan X", then "User script options". Add `https://examplechan.com/*` under "User excludes".
+  - for Greasemonkey 3: Go to the "User Scripts" tab of about:addons, find 4chan X, and click "Options". On the "Script Settings" tab, find the relevant entry under "Included Pages". Select it and click "Add as user exclude".
+  - for the Chrome extension: Go to `chrome://extensions/`, find 4chan X, and click the "Details" button. Under "Permissions", select the sites you want 4chan X to be allowed to run on.
+  - If you are using the userscript and not auto-updating 4chan X, you can also edit the script, deleting the relevant `// @include` lines.
+
 
 ### I'm having trouble with the captcha. How can I fix it?
 See the [[Captcha FAQ]] page.
