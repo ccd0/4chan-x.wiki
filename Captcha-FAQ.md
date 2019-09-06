@@ -47,3 +47,5 @@ If you're thinking of buying a Pass because of annoying "Click verify once there
 Most imageboards either don't require captchas to post at all or require them only in limited circumstances. 
 Consider using another site. 
 4chan X works on many Tinyboard-based sites by default, and if your preferred site isn't on the default list, you can enable 4chan X on it by following [these instructions](https://github.com/ccd0/4chan-x/wiki/Frequently-Asked-Questions#other-imageboards).
+
+If you know any other alternatives to a Pass / captcha, feel free to add them to this page.
