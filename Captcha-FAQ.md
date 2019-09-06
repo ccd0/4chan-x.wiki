@@ -1,6 +1,6 @@
 ### What happened to the text version of the captcha?
 
-4chan doesn't support it anymore. Google is planning to shut it down on its end on [March 31, 2018](https://developers.google.com/recaptcha/docs/faq#what-happens-to-recaptcha-v1), and has been making it increasingly vulnerable to automatic solving to encourage sites to upgrade to its "improved" version 2 of Recaptcha.
+4chan doesn't support it anymore. Google shut it down on its end in [2018](https://developers.google.com/recaptcha/docs/faq#what-happens-to-recaptcha-v1).
 
 ### Sometimes I can post without filling out the captcha. Why is that?
 
@@ -22,7 +22,7 @@ Google has blocked you from using Recaptcha entirely. If the strategies for the 
 
 ### Can the captcha be automated? What is the captcha's effect on spam?
 
-The captcha can be trivially automated by inputting a large number of random guesses, using multiple proxies to circumvent Google's rate limiting. Some have reported success with [neural networks](https://desuarchive.org/qa/thread/1784152/#1785846). The captcha does not stop spambots, but can slow them down. Spamming can also be done by paying humans for captcha solves.
+The captcha can be trivially automated by inputting a large number of random guesses, using multiple proxies to circumvent Google's rate limiting. Some have reported success with [neural networks](https://desuarchive.org/qa/thread/1784152/#1785846). The captcha does not stop spambots, but can slow them down. Spamming can also be done by paying humans for captcha solves. The [Buster](https://github.com/dessant/buster) extension can be used to solve the audio version of Recaptcha.
 
 ### Why do I have to copy a code when "Force Noscript Captcha" is turned on but other users don't?
 
@@ -32,19 +32,18 @@ Having to copy a code is the default behavior of Google's no-script fallback cap
 
 It allows you to solve captchas with the number pad or the "uiojklm,." characters. And if using the mouse on the noscript captcha, it allows you to click anywhere in the square instead of just on the checkbox.
 
-### What alternatives are available if I can't solve the captcha and don't want to buy a pass? Are there plans for 4chan X to work with any of them?
+### <a name="alternatives"> What alternatives are available if I don't want to or can't solving the captcha or buy a pass?
 
-A large list of imageboards can be found here:
-https://docs.google.com/document/d/1-xxHkBnhIg3UKUQlkVYdSKkGgyAWkvJVjTTMNCIpqOo/
+The **[Buster](https://github.com/dessant/buster)** extension can be used to solve the audio version of Recaptcha.
 
-Some other lists can be found at:
-- http://www.allchans.org/
-- http://www.1ch.us/
+You can buy solved CAPTCHAs at captcha.guru, 2captcha, and similar services.
+They're a bit slow, but sufficient for image dumping. 
+Depending on how much you post, this can be cheaper than a Pass, and it doesn't require cryptocurrency to purchase. 
+4chan X has integrated support for services that use 2captcha's API. 
+Go to **Advanced > Captcha Solving Service** in the settings panel to set it up.
 
-There is also an effort to document imageboards in machine-friendly format here:
-- https://github.com/ccd0/imageboards.json
+If you're thinking of buying a Pass because of annoying "Click verify once there are none left" captchas, you may be able to get rid of them for free by checking **Force Noscript Captcha** in your settings.
 
-There is also a small open list of imageboards inviting 4chan users who want to get away from the captcha issues here:
-- https://github.com/ccd0/4chan-x/wiki/4chan-Alternatives
-
-There is an effort underway to make 4chan X work on imageboards based on Tinyboard or its successor software vichan. This may be extended to other imageboard scripts in the future. Only a subset of 4chan X's features are available so far. See [these instructions](https://github.com/ccd0/4chan-x/wiki/Frequently-Asked-Questions/#other-imageboards).
+Most imageboards either don't require captchas to post at all or require them only in limited circumstances. 
+Consider using another site. 
+4chan X works on many Tinyboard-based sites by default, and if your preferred site isn't on the default list, you can enable 4chan X on it by following [these instructions](https://github.com/ccd0/4chan-x/wiki/Frequently-Asked-Questions#other-imageboards).
