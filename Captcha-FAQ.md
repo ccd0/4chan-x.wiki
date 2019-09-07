@@ -32,7 +32,7 @@ Having to copy a code is the default behavior of Google's no-script fallback cap
 
 It allows you to solve captchas with the number pad or the "uiojklm,." characters. And if using the mouse on the noscript captcha, it allows you to click anywhere in the square instead of just on the checkbox.
 
-### <a name="alternatives"> What alternatives are available if I don't want to or can't solving the captcha or buy a pass?
+### <a name="alternatives"> What alternatives are available if I don't want to or can't solve the captcha or buy a pass?
 
 The **[Buster](https://github.com/dessant/buster)** extension can be used to solve the audio version of Recaptcha.
 
