@@ -36,8 +36,7 @@ Samachan is an international English language imageboard focused on Japanese and
 ### /co/
 
 ### /d/
-# [Fapchan](http://fapchan.org)
-Fapchan is an imageboard dedicated to pornographic imagery with a long history. Founded in the mid-2000s, fapchan is one of the older imageboards around. Boards for 2D, 3D, Erotic Hypnosis, Feminization, Guro, and more are available and ready to be posted on! Questions regarding the site? Hop by /dev/ and you can expect a prompt response to any questions you may have about the site.
+
 ### /diy/
 
 ### /e/
