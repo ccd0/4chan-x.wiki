@@ -12,7 +12,7 @@ Google solves harder captchas to users its "risk analysis" engine believes are m
 
 In some cases, this issue can be cleared up by deleting your Google cookies, signing in/out of Google, or configuring your privacy settings (e.g. allowing forging rather than blocking referrers).
 
-You can also try checking the "Force Noscript Captcha" option. This will give you the captcha you'd get if Javascript was disabled, with some convenience enhancements from 4chan X. Google calls this a harder captcha, but in my and other users' experience, it is much easier. You may have to solve it multiple times, but there will be no "click until gone" puzzles. The downside is that for some users, Google will block them from using the noscript version of the captcha entirely.
+(Update: As of 2019 Dec 15, the noscript captcha appears to have been disabled on 4chan.) You can also try checking the "Force Noscript Captcha" option. This will give you the captcha you'd get if Javascript was disabled, with some convenience enhancements from 4chan X. Google calls this a harder captcha, but in my and other users' experience, it is much easier. You may have to solve it multiple times, but there will be no "click until gone" puzzles. The downside is that for some users, Google will block them from using the noscript version of the captcha entirely.
 
 Audio captcha may also be easier for some users.
 
@@ -42,7 +42,7 @@ Depending on how much you post, this can be cheaper than a Pass, and it doesn't 
 4chan X has integrated support for services that use 2captcha's API. 
 Go to **Advanced > Captcha Solving Service** in the settings panel to set it up.
 
-If you're thinking of buying a Pass because of annoying "Click verify once there are none left" captchas, you may be able to get rid of them for free by checking **Force Noscript Captcha** in your settings.
+(Update: As of 2019 Dec 15, the noscript captcha appears to have been disabled on 4chan.) If you're thinking of buying a Pass because of annoying "Click verify once there are none left" captchas, you may be able to get rid of them for free by checking **Force Noscript Captcha** in your settings.
 
 Most imageboards either don't require captchas to post at all or require them only in limited circumstances. 
 Consider using another site. 
