@@ -11,7 +11,7 @@ Users looking for other sites should also check out these lists:
 
 ### /a/
 # [Samachan](https://Samachan.org)
-Samachan is an international English language imageboard focused on Japanese and niche hobbies, we have a friendly community and an interactive moderation team. We have two boards, Anime/Otaku (/a/) and 2D/Everything (/z/). We even have a Liveposting board (live.samachan.org/r/) where we organize streams to watch together, chat, and enjoy fun discussions with other fans of anime and Japanese media.
+Samachan is an international English language imageboard focused on Japanese and niche hobbies, we have a friendly community and an interactive moderation team. We have two boards, Anime/Otaku (/a/) and 2D/Everything (/z/).
 ### /aco/
 
 ### /adv/
