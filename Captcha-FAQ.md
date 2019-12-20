@@ -1,3 +1,7 @@
+### What happened to the non-Javascript version of the captcha?
+
+It appears to be disabled on 4chan, but there are other sites that it works on, so it isn't completely killed from Google's end yet. It only works on sites where [the captcha difficulty is set to easy](http://web.archive.org/web/20181022173702/https://developers.google.com/recaptcha/docs/faq#does-recaptcha-support-users-that-dont-have-javascript-enabled), so a change of the difficulty setting on 4chan's part is one possible explanation.
+
 ### What happened to the text version of the captcha?
 
 4chan doesn't support it anymore. Google shut it down on its end in [2018](https://developers.google.com/recaptcha/docs/faq#what-happens-to-recaptcha-v1).
