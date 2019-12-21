@@ -6,6 +6,7 @@ Users looking for other sites should also check out these lists:
 - http://overchan.net/
 - http://www.1ch.us/
 - http://www.allchans.org/
+- https://endchan.net/
 
 ### /3/
 
