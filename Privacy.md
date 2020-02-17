@@ -9,11 +9,9 @@
 
 In an earlier version of 4chan X not maintained by me, error reports were automatically sent back to the maintainer, but this was discontinued in November 2013.  This version of 4chan X has an error reporting feature, but it is done manually by clicking a `Report` link, and you can edit the information sent.
 
-The ancient copypasta about 4chan X being a botnet was always a troll, as you can verify by [compiling 4chan X yourself](https://github.com/ccd0/4chan-x/blob/master/CONTRIBUTING.md#development--contribution).
-
 ### Does 4chan X send data to any other sites?
 
-Other than 4chan itself and other imageboards you configure it to run on, 4chan X communicates with these sites:
+Other than the imageboards you use 4chan X on, 4chan X communicates with these sites:
 
 - 4chan X periodically checks the sites it is configured to get archive list updates from (by default https://mayhemydg.github.io/archives.json/archives.json). You can turn this off by unchecking `Auto-update` in the `Archives` section of the `Advanced` settings page.
 
