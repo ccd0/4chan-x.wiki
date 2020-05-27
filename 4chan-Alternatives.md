@@ -10,8 +10,7 @@ Users looking for other sites should also check out these lists:
 ### /3/
 
 ### /a/
-# [Samachan](https://Samachan.org)
-Samachan is an international English language imageboard focused on Japanese and niche hobbies, we have a friendly community and an interactive moderation team. We have two boards, Anime/Otaku (/a/) and 2D/Everything (/z/).
+
 ### /aco/
 
 ### /adv/
