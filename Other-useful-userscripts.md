@@ -8,5 +8,4 @@ Below are additional userscripts that enhance imageboard functionality.
 + [**toshino**](https://github.com/toshinoo/toshino): Various quality of life improvements.
 + [**Ghostpost mixer**](https://git.coom.tech/gg1234/4chan-ghostpostmixer/): Widespread, mutual usage of this script would decrease janitor power. Sources 3rd-party archives to recover jannie'd posts in a thread, inserting them seamlessly along other posts. Also inserts ghost posts, posts that you would have to check the archive to see. Experimental. 
 + [**SpookyX**](https://github.com/Fiddlekins/SpookyX): 4chanX for FoolFuuka imageboards (archives).
-If you don't see a script here that you think should be, feel  free to add it
 + [**4chan-x show page in the title**](https://git.coom.tech/g/userscripts/raw/branch/master/4chan-x-show-page-in-title.user.js): Monitor a thread's page placement just by looking at the tab title. Useful for keeping track of many open threads.
