@@ -9,3 +9,4 @@ Below are additional userscripts that enhance imageboard functionality.
 + [**SpookyX**](https://github.com/Fiddlekins/SpookyX): 4chanX for FoolFuuka imageboards (archives).
 + [**toshino**](https://github.com/toshinoo/toshino): Various quality of life improvements for the native extension. (A 4chanX lite?)
 + [**Youtube Playlist**](https://gitlab.com/ykk0t/userscripts/-/blob/main/4chan/yt-playlist.user.js): Provides an automatic playlist of all the youtube videos in the currently visible thread. Integrates well with the 4chanX topbar.
++ [**hljs-on-g.user.js**](https://git.coom.tech/g/userscripts/raw/branch/master/hljs-on-g.user.js) Highlights code blocks of many languages better. (Particularly Lisp code).
