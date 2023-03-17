@@ -10,3 +10,5 @@ Below are additional userscripts that enhance imageboard functionality.
 + [**SpookyX**](https://github.com/Fiddlekins/SpookyX): 4chanX for FoolFuuka imageboards (archives).
 + [**toshino**](https://github.com/toshinoo/toshino): Various quality of life improvements for the native extension. (A 4chanX lite?)
 + [**Youtube Playlist**](https://gitlab.com/ykk0t/userscripts/-/blob/main/4chan/4chan-X-yt-playlist.user.js): Provides an automatic playlist of all the youtube videos in the currently visible thread. Integrates well with the 4chanX topbar.
+# Styles
++ [**4chan-win95**](https://github.com/2641a40fd44383320adde4b027a1d0b03bd550/4chan-win95): Transform 4chan into a Windows 9x interface
