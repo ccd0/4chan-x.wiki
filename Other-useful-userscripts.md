@@ -7,6 +7,7 @@ Below are additional userscripts that enhance imageboard functionality.
 + [**4chan-x show page in the title**](https://git.coom.tech/g/userscripts/raw/branch/master/4chan-x-show-page-in-title.user.js): Monitor a thread's page placement just by looking at the tab title. Useful for keeping track of many open threads.
 + [**Ghostpost mixer**](https://git.coom.tech/gg1234/4chan-ghostpostmixer/): Widespread, mutual usage of this script would decrease janitor power. Sources 3rd-party archives to recover jannie'd posts in a thread, inserting them seamlessly along other posts. Also inserts ghost posts, posts that you would have to check the archive to see. Experimental. 
 + [**hljs-on-g.user.js**](https://git.coom.tech/g/userscripts/raw/branch/master/hljs-on-g.user.js) Highlights code blocks of many languages better. (Particularly Lisp code).
++ [**Joshi Koukousei**](https://git.coom.tech/araragi/JKCS): The captcha solver made by and for japanese high school girls!
 + [**SpookyX**](https://github.com/Fiddlekins/SpookyX): 4chanX for FoolFuuka imageboards (archives).
 + [**toshino**](https://github.com/toshinoo/toshino): Various quality of life improvements for the native extension. (A 4chanX lite?)
 + [**Youtube Playlist**](https://gitlab.com/ykk0t/userscripts/-/blob/main/4chan/4chan-X-yt-playlist.user.js): Provides an automatic playlist of all the youtube videos in the currently visible thread. Integrates well with the 4chanX topbar.
